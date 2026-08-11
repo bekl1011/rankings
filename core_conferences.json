@@ -1,0 +1,4826 @@
+[
+  {
+    "name": "AAAI Conference on Human Computation and Crowdsourcing",
+    "abbr": "HCOMP",
+    "rank": "B",
+    "category": "4608"
+  },
+  {
+    "name": "AAAI/ACM Conference on AI, Ethics, and Society",
+    "abbr": "AIES",
+    "rank": "C",
+    "category": "4608"
+  },
+  {
+    "name": "ACIS Conference on Software Engineering Research, Management and Applications",
+    "abbr": "SERA",
+    "rank": "C",
+    "category": "4612"
+  },
+  {
+    "name": "ACM Conference on Applications, Technologies, Architectures, and Protocols for Computer Communication",
+    "abbr": "SIGCOMM",
+    "rank": "A*",
+    "category": "4606"
+  },
+  {
+    "name": "ACM Conference on Computer and Communications Security",
+    "abbr": "CCS",
+    "rank": "A*",
+    "category": "4604"
+  },
+  {
+    "name": "ACM Conference on Computer Supported Cooperative Work",
+    "abbr": "CSCW",
+    "rank": "A",
+    "category": "4608"
+  },
+  {
+    "name": "ACM Conference on Economics and Computation",
+    "abbr": "EC",
+    "rank": "A*",
+    "category": "4602"
+  },
+  {
+    "name": "ACM Conference on Learning @ Scale",
+    "abbr": "L@S",
+    "rank": "B",
+    "category": "4601"
+  },
+  {
+    "name": "ACM Conference on Object Oriented Programming Systems Languages and Applications",
+    "abbr": "OOPSLA",
+    "rank": "A",
+    "category": "4612"
+  },
+  {
+    "name": "ACM Conference on Security and Privacy in Wireless and Mobile Networks",
+    "abbr": "ACM_WiSec",
+    "rank": "B",
+    "category": "4604"
+  },
+  {
+    "name": "ACM Int'l Symposium on Field Programmable Gate Arrays",
+    "abbr": "FPGA",
+    "rank": "A",
+    "category": "CSE"
+  },
+  {
+    "name": "ACM International Conference on Advances in Computer Entertainment (merged with DIMEA, Digital Interactive Media in Entertainment and Arts, in 2009)",
+    "abbr": "ACE",
+    "rank": "C",
+    "category": "4607"
+  },
+  {
+    "name": "ACM International Conference on Advances in Geographic Information Systems",
+    "abbr": "SIGSPATIAL",
+    "rank": "A",
+    "category": "4601"
+  },
+  {
+    "name": "ACM International Conference on Emerging Networking Experiments and Technologies",
+    "abbr": "CoNEXT",
+    "rank": "A",
+    "category": "4606"
+  },
+  {
+    "name": "ACM International Conference on Information and Knowledge Management",
+    "abbr": "CIKM",
+    "rank": "A",
+    "category": "4605"
+  },
+  {
+    "name": "ACM International Conference on Interactive Media Experiences",
+    "abbr": "IMX",
+    "rank": "C",
+    "category": "4608"
+  },
+  {
+    "name": "ACM International Conference on Knowledge Discovery and Data Mining",
+    "abbr": "KDD",
+    "rank": "A*",
+    "category": "4605"
+  },
+  {
+    "name": "ACM International Conference on Mobile Computing and Networking",
+    "abbr": "MOBICOM",
+    "rank": "A*",
+    "category": "4606"
+  },
+  {
+    "name": "ACM International Conference on Multimedia in Asia",
+    "abbr": "MM_Asia",
+    "rank": "C",
+    "category": "4603"
+  },
+  {
+    "name": "ACM International Conference on Recommender Systems",
+    "abbr": "RecSys",
+    "rank": "A",
+    "category": "4605"
+  },
+  {
+    "name": "ACM International Conference on Research and Development in Information Retrieval",
+    "abbr": "SIGIR",
+    "rank": "A*",
+    "category": "4605"
+  },
+  {
+    "name": "ACM International Conference on Supercomputing",
+    "abbr": "ICS",
+    "rank": "A",
+    "category": "CSE"
+  },
+  {
+    "name": "ACM International Conference on the Foundations of Software Engineering (was ESEC/FSE, changed 2024; duplicate previously listed as ESEC, removed from DB)",
+    "abbr": "FSE",
+    "rank": "A*",
+    "category": "4612"
+  },
+  {
+    "name": "ACM International Conference on Web Search and Data Mining",
+    "abbr": "WSDM",
+    "rank": "A",
+    "category": "4605"
+  },
+  {
+    "name": "ACM International Symposium on Computer Architecture",
+    "abbr": "ISCA",
+    "rank": "A*",
+    "category": "CSE"
+  },
+  {
+    "name": "ACM International Symposium on High Performance Distributed Computing",
+    "abbr": "HPDC",
+    "rank": "A",
+    "category": "4606"
+  },
+  {
+    "name": "ACM International Wireless Communications and Mobile Computing Conference",
+    "abbr": "IWCMC",
+    "rank": "B",
+    "category": "4606"
+  },
+  {
+    "name": "ACM Multimedia",
+    "abbr": "ACMMM",
+    "rank": "A*",
+    "category": "4603"
+  },
+  {
+    "name": "ACM Multimedia Systems Conference",
+    "abbr": "MMSys",
+    "rank": "A",
+    "category": "4606"
+  },
+  {
+    "name": "ACM SIG International Conference on Computer Graphics and Interactive Techniques",
+    "abbr": "SIGGRAPH",
+    "rank": "A*",
+    "category": "4607"
+  },
+  {
+    "name": "ACM SIGGRAPH conference on Motion Interaction and Games",
+    "abbr": "MIG",
+    "rank": "C",
+    "category": "4607"
+  },
+  {
+    "name": "ACM SIGGRAPH/Eurographics Symposium on Computer Animation",
+    "abbr": "SCA",
+    "rank": "B",
+    "category": "4607"
+  },
+  {
+    "name": "ACM SIGIR Conference on Human Information Interaction And Retrieval",
+    "abbr": "CHIIR",
+    "rank": "B",
+    "category": "4605"
+  },
+  {
+    "name": "ACM SIGMOBILE International Conference on Mobile Systems, Applications and Services",
+    "abbr": "Mobisys",
+    "rank": "A",
+    "category": "4606"
+  },
+  {
+    "name": "ACM SIGMOD-SIGACT-SIGART Conference on Principles of Database Systems",
+    "abbr": "PODS",
+    "rank": "A*",
+    "category": "4605"
+  },
+  {
+    "name": "ACM SIGOPS Symposium on Operating Systems Principles",
+    "abbr": "SOSP",
+    "rank": "A*",
+    "category": "4606"
+  },
+  {
+    "name": "ACM SIGPLAN Conference on Languages, Compilers and Tools for Embedded Systems",
+    "abbr": "LCTES",
+    "rank": "B",
+    "category": "4606"
+  },
+  {
+    "name": "ACM SIGPLAN Workshop on Partial Evaluation and Program Manipulation",
+    "abbr": "PEPM",
+    "rank": "C",
+    "category": "4612"
+  },
+  {
+    "name": "ACM SIGSIM Conference on Principles of Advanced Discrete Simulation (was Parallel and Distributed Simulation)",
+    "abbr": "PADS",
+    "rank": "B",
+    "category": "4606"
+  },
+  {
+    "name": "ACM Special Interest Group on Computer Science Education Conference",
+    "abbr": "SIGCSE",
+    "rank": "A",
+    "category": "4608"
+  },
+  {
+    "name": "ACM Special Interest Group on Management of Data Conference",
+    "abbr": "SIGMOD",
+    "rank": "A*",
+    "category": "4605"
+  },
+  {
+    "name": "ACM Special Interest Group on Supporting Group Work (was SIGGRoup)",
+    "abbr": "Group",
+    "rank": "B",
+    "category": "4608"
+  },
+  {
+    "name": "ACM Symposium on Access Control Models and Technologies (previously ACM Workshop on Role-Based Access Control, RBAC, changed in 2000)",
+    "abbr": "SACMAT",
+    "rank": "C",
+    "category": "4604"
+  },
+  {
+    "name": "ACM Symposium on Applied Perception",
+    "abbr": "SAP",
+    "rank": "B",
+    "category": "4608"
+  },
+  {
+    "name": "ACM Symposium on Document Engineering",
+    "abbr": "DocEng",
+    "rank": "B",
+    "category": "4605"
+  },
+  {
+    "name": "ACM Symposium on Mobile Ad Hoc Networking and Computing",
+    "abbr": "MOBIHOC",
+    "rank": "B",
+    "category": "4606"
+  },
+  {
+    "name": "ACM Symposium on Principles of Distributed Computing",
+    "abbr": "PODC",
+    "rank": "A*",
+    "category": "4606"
+  },
+  {
+    "name": "ACM Symposium on Solid and Physical Modelling",
+    "abbr": "SPM",
+    "rank": "C",
+    "category": "4607"
+  },
+  {
+    "name": "ACM Symposium on Theory of Computing",
+    "abbr": "STOC",
+    "rank": "A*",
+    "category": "4613"
+  },
+  {
+    "name": "ACM Symposium on User Interface Software and Technology",
+    "abbr": "UIST",
+    "rank": "A*",
+    "category": "4608"
+  },
+  {
+    "name": "ACM Virtual Reality Software and Technology",
+    "abbr": "VRST",
+    "rank": "B",
+    "category": "4607"
+  },
+  {
+    "name": "ACM-SIGACT Symposium on Principles of Programming Languages",
+    "abbr": "POPL",
+    "rank": "A*",
+    "category": "4612"
+  },
+  {
+    "name": "ACM-SIGPLAN Conference on Programming Language Design and Implementation",
+    "abbr": "PLDI",
+    "rank": "A*",
+    "category": "4612"
+  },
+  {
+    "name": "ACM-SIGRAPH Interactive 3D Graphics and Games",
+    "abbr": "I3DG",
+    "rank": "B",
+    "category": "4607"
+  },
+  {
+    "name": "ACM/IEEE International Conference on Human-Robot Interaction",
+    "abbr": "HRI",
+    "rank": "A*",
+    "category": "4608"
+  },
+  {
+    "name": "ACM/IEEE International Conference on Modelling, Analysis and Simulation of Wireless and Mobile Systems",
+    "abbr": "MSWIM",
+    "rank": "A",
+    "category": "4606"
+  },
+  {
+    "name": "ACM/IFIP/USENIX International Middleware Conference",
+    "abbr": "Middleware",
+    "rank": "A",
+    "category": "4606"
+  },
+  {
+    "name": "ACM/SIAM Symposium on Discrete Algorithms",
+    "abbr": "SODA",
+    "rank": "A*",
+    "category": "4613"
+  },
+  {
+    "name": "ACM/SPEC International Conference on Performance Engineering",
+    "abbr": "ICPE",
+    "rank": "B",
+    "category": "4612"
+  },
+  {
+    "name": "ACS/IEEE International Conference on Computer Systems and Applications",
+    "abbr": "AICCSA",
+    "rank": "C",
+    "category": "46"
+  },
+  {
+    "name": "Advanced Concepts for Intelligent Vision Systems",
+    "abbr": "ACIVS",
+    "rank": "B",
+    "category": "4603"
+  },
+  {
+    "name": "Advanced Visual Interfaces",
+    "abbr": "AVI",
+    "rank": "B",
+    "category": "4608"
+  },
+  {
+    "name": "Advances in Cryptology",
+    "abbr": "CRYPTO",
+    "rank": "A*",
+    "category": "4604"
+  },
+  {
+    "name": "Advances in Financial Technologies",
+    "abbr": "AFT",
+    "rank": "B",
+    "category": "4606"
+  },
+  {
+    "name": "Advances in Modal Logic",
+    "abbr": "AiML",
+    "rank": "B",
+    "category": "4613"
+  },
+  {
+    "name": "Advances in Neural Information Processing Systems (was NIPS)",
+    "abbr": "NeurIPS",
+    "rank": "A*",
+    "category": "4611"
+  },
+  {
+    "name": "Algorithmic Learning Theory",
+    "abbr": "ALT",
+    "rank": "B",
+    "category": "4611"
+  },
+  {
+    "name": "Algorithms and Data Structures Symposium (was Workshop on Algorithms and Data Structures)",
+    "abbr": "WADS",
+    "rank": "B",
+    "category": "4613"
+  },
+  {
+    "name": "Annual Computer Security Applications Conference",
+    "abbr": "ACSAC",
+    "rank": "A",
+    "category": "4604"
+  },
+  {
+    "name": "Annual Conference on Computer Science Logic",
+    "abbr": "CSL",
+    "rank": "B",
+    "category": "4613"
+  },
+  {
+    "name": "Annual Conference on Innovation and Technology in Computer Science Education",
+    "abbr": "ITiCSE",
+    "rank": "B",
+    "category": "4608"
+  },
+  {
+    "name": "Annual Conference on Privacy, Security and Trust",
+    "abbr": "PST",
+    "rank": "C",
+    "category": "4604"
+  },
+  {
+    "name": "Annual International Workshop on Presence",
+    "abbr": "ISPR",
+    "rank": "C",
+    "category": "4607"
+  },
+  {
+    "name": "Annual Meeting of the Cognitive Science Society",
+    "abbr": "CogSci",
+    "rank": "B",
+    "category": "4602"
+  },
+  {
+    "name": "Annual Meeting of the Special Interest Group on Discourse and Dialog",
+    "abbr": "SIGdial",
+    "rank": "B",
+    "category": "4602"
+  },
+  {
+    "name": "Applications of Information Visualization",
+    "abbr": "IV-App",
+    "rank": "C",
+    "category": "4608"
+  },
+  {
+    "name": "Applications of Natural Language to Data Bases",
+    "abbr": "NLDB",
+    "rank": "C",
+    "category": "4602"
+  },
+  {
+    "name": "Applied Computing Conference",
+    "abbr": "ACC",
+    "rank": "C",
+    "category": "4601"
+  },
+  {
+    "name": "Architectural Support for Programming Languages and Operating Systems",
+    "abbr": "ASPLOS",
+    "rank": "A*",
+    "category": "4612"
+  },
+  {
+    "name": "ArtsIT, Interactivity & Game Creation (was International Conference on Arts and Technology)",
+    "abbr": "ArtsIT",
+    "rank": "C",
+    "category": "4607"
+  },
+  {
+    "name": "Asia and South Pacific Design Automation Conference",
+    "abbr": "ASPDAC",
+    "rank": "B",
+    "category": "4606"
+  },
+  {
+    "name": "Asia Conference on Information, Computer and Communications Security",
+    "abbr": "AsiaCCS",
+    "rank": "A",
+    "category": "4604"
+  },
+  {
+    "name": "Asia Pacific Conference on Communications",
+    "abbr": "APCC",
+    "rank": "C",
+    "category": "4606"
+  },
+  {
+    "name": "Asia Pacific Symposium on Intelligent and Evolutionary Systems (was Australia-Japan Joint Workshop on  Intelligent and Evolutionary Systems)",
+    "abbr": "IES",
+    "rank": "C",
+    "category": "4602"
+  },
+  {
+    "name": "Asia-Pacific Bioinformatics Conference",
+    "abbr": "APBC",
+    "rank": "B",
+    "category": "4601"
+  },
+  {
+    "name": "Asia-Pacific Network Operations and Management Symposium",
+    "abbr": "APNOMS",
+    "rank": "C",
+    "category": "4606"
+  },
+  {
+    "name": "Asia-Pacific Services Computing Conference",
+    "abbr": "APSCC",
+    "rank": "C",
+    "category": "4606"
+  },
+  {
+    "name": "Asia-Pacific Software Engineering Conference",
+    "abbr": "APSEC",
+    "rank": "C",
+    "category": "4612"
+  },
+  {
+    "name": "Asian Conference on Computer Vision",
+    "abbr": "ACCV",
+    "rank": "B",
+    "category": "4603"
+  },
+  {
+    "name": "Asian Conference on Intelligent Information and Database Systems",
+    "abbr": "ACIIDS",
+    "rank": "B",
+    "category": "4605"
+  },
+  {
+    "name": "Asian Conference on Machine Learning",
+    "abbr": "ACML",
+    "rank": "C",
+    "category": "4611"
+  },
+  {
+    "name": "ASIAN Symposium on Programming Languages and Systems",
+    "abbr": "APLAS",
+    "rank": "B",
+    "category": "4612"
+  },
+  {
+    "name": "Association for Computational Linguistics",
+    "abbr": "ACL",
+    "rank": "A*",
+    "category": "4602"
+  },
+  {
+    "name": "Association for Computer-Aided Architectural Design Research in Asia (CAADRIA) annual conference",
+    "abbr": "CAADRIA",
+    "rank": "C",
+    "category": "4601"
+  },
+  {
+    "name": "Automated Software Engineering Conference",
+    "abbr": "ASE",
+    "rank": "A*",
+    "category": "4612"
+  },
+  {
+    "name": "Automation of Software Test",
+    "abbr": "AST",
+    "rank": "C",
+    "category": "4612"
+  },
+  {
+    "name": "Body Sensor Networks",
+    "abbr": "BSN",
+    "rank": "C",
+    "category": "4601"
+  },
+  {
+    "name": "British Computer Society Conference on Human-Computer Interaction",
+    "abbr": "HCI",
+    "rank": "National",
+    "category": "4608"
+  },
+  {
+    "name": "British Machine Vision Conference",
+    "abbr": "BMVC",
+    "rank": "A",
+    "category": "4603"
+  },
+  {
+    "name": "Certified Programs and Proofs",
+    "abbr": "CPP",
+    "rank": "B",
+    "category": "4613"
+  },
+  {
+    "name": "Cologne-Twente Workshop on Graphs and Combinatorial Optimization",
+    "abbr": "CTW",
+    "rank": "C",
+    "category": "4613"
+  },
+  {
+    "name": "Combinatorial Pattern Matching",
+    "abbr": "CPM",
+    "rank": "B",
+    "category": "4603"
+  },
+  {
+    "name": "Computability in Europe: Logic and Theory of Algorithms",
+    "abbr": "CiE",
+    "rank": "C",
+    "category": "4613"
+  },
+  {
+    "name": "Computer Aided Verification",
+    "abbr": "CAV",
+    "rank": "A*",
+    "category": "4612"
+  },
+  {
+    "name": "Computer Algebra in Scientific Computing",
+    "abbr": "CASC",
+    "rank": "B",
+    "category": "4613"
+  },
+  {
+    "name": "Computer Animation, Information Visualisation, and Digital Effects",
+    "abbr": "CAivDE",
+    "rank": "C",
+    "category": "4607"
+  },
+  {
+    "name": "Computer Graphics International",
+    "abbr": "CGI",
+    "rank": "C",
+    "category": "4607"
+  },
+  {
+    "name": "Computer Sciences and Information Technologies",
+    "abbr": "CSIT",
+    "rank": "National",
+    "category": "4602"
+  },
+  {
+    "name": "Conference for the International Simulation and Gaming Association",
+    "abbr": "ISAGA",
+    "rank": "C",
+    "category": "4607"
+  },
+  {
+    "name": "Conference in Uncertainty in Artificial Intelligence",
+    "abbr": "UAI",
+    "rank": "A",
+    "category": "4602"
+  },
+  {
+    "name": "Conference of the Association of Asian-Pacific Operational Research Societies",
+    "abbr": "APORS",
+    "rank": "C",
+    "category": "4602"
+  },
+  {
+    "name": "Conference of the European Association for Machine Translation",
+    "abbr": "EAMT",
+    "rank": "C",
+    "category": "4602"
+  },
+  {
+    "name": "Conference of the European Society for Fuzzy Logic and Technologies",
+    "abbr": "EUSFLAT",
+    "rank": "C",
+    "category": "4602"
+  },
+  {
+    "name": "Conference on Agile Software Development",
+    "abbr": "XP",
+    "rank": "B",
+    "category": "4612"
+  },
+  {
+    "name": "Conference on Algebra and Coalgebra in Computer Science",
+    "abbr": "CALCO",
+    "rank": "B",
+    "category": "4613"
+  },
+  {
+    "name": "Conference on Algorithmic Aspects in Information and Management",
+    "abbr": "AAIM",
+    "rank": "C",
+    "category": "4613"
+  },
+  {
+    "name": "Conference on Combinatorial Optimization and Applications",
+    "abbr": "COCOA",
+    "rank": "C",
+    "category": "4602"
+  },
+  {
+    "name": "Conference on Computational Natural Language Learning",
+    "abbr": "CoNLL",
+    "rank": "B",
+    "category": "4602"
+  },
+  {
+    "name": "CONFERENCE ON COMPUTER SCIENCE AND INTELLIGENCE SYSTEMS",
+    "abbr": "FedCSIS",
+    "rank": "C",
+    "category": "4602"
+  },
+  {
+    "name": "Conference on File and Storage Technologies",
+    "abbr": "FAST",
+    "rank": "A",
+    "category": "4605"
+  },
+  {
+    "name": "Conference on Games (was Computational Intelligence and Games CIG)",
+    "abbr": "COG",
+    "rank": "C",
+    "category": "4607"
+  },
+  {
+    "name": "Conference on Innovative Data Systems Research",
+    "abbr": "CIDR",
+    "rank": "A",
+    "category": "4605"
+  },
+  {
+    "name": "Conference on Integer Programming and Combinatorial Optimization",
+    "abbr": "IPCO",
+    "rank": "B",
+    "category": "4613"
+  },
+  {
+    "name": "Conference on Intelligent Computer Mathematics",
+    "abbr": "CICM",
+    "rank": "C",
+    "category": "4613"
+  },
+  {
+    "name": "Conference on Interactive Theorem Proving (previously TPHOLs, changed in 2009)",
+    "abbr": "ITP",
+    "rank": "B",
+    "category": "4613"
+  },
+  {
+    "name": "Conference on Learning Theory",
+    "abbr": "COLT",
+    "rank": "A*",
+    "category": "4611"
+  },
+  {
+    "name": "Conference on Software Engineering Education and Training (previously Conference is Software Engineering Education, CSEE, changed in 1997)",
+    "abbr": "CSEET",
+    "rank": "C",
+    "category": "4608"
+  },
+  {
+    "name": "Conference on Theory and Applications of Models of Computation",
+    "abbr": "TAMC",
+    "rank": "C",
+    "category": "4613"
+  },
+  {
+    "name": "Cooperative Design, Visualization, and Engineering",
+    "abbr": "CDVE",
+    "rank": "C",
+    "category": "4608"
+  },
+  {
+    "name": "Creativity and Cognition",
+    "abbr": "C&C",
+    "rank": "B",
+    "category": "4608"
+  },
+  {
+    "name": "Cryptographers Track at RSA Conference",
+    "abbr": "CT-RSA",
+    "rank": "B",
+    "category": "4604"
+  },
+  {
+    "name": "Current Trends in Theory and Practice of Computer Science",
+    "abbr": "SOFSEM",
+    "rank": "B",
+    "category": "46"
+  },
+  {
+    "name": "Data Compression Conference",
+    "abbr": "DCC",
+    "rank": "B",
+    "category": "4605"
+  },
+  {
+    "name": "Data Warehousing and Knowledge Discovery",
+    "abbr": "DaWaK",
+    "rank": "B",
+    "category": "4605"
+  },
+  {
+    "name": "Design Automation Conf",
+    "abbr": "DAC",
+    "rank": "A*",
+    "category": "CSE"
+  },
+  {
+    "name": "Design, Automation and Test in Europe Conference",
+    "abbr": "DATE",
+    "rank": "A",
+    "category": "CSE"
+  },
+  {
+    "name": "Designing Interactive Systems",
+    "abbr": "DIS",
+    "rank": "A",
+    "category": "4608"
+  },
+  {
+    "name": "Developments in eSystems Engineering",
+    "abbr": "DeSE",
+    "rank": "C",
+    "category": "46"
+  },
+  {
+    "name": "Developments in Language Theory",
+    "abbr": "DLT",
+    "rank": "C",
+    "category": "4613"
+  },
+  {
+    "name": "Digital Audio Effects Conference",
+    "abbr": "DAFX",
+    "rank": "C",
+    "category": "4603"
+  },
+  {
+    "name": "Digital Games Research Conference",
+    "abbr": "DIGRA",
+    "rank": "C",
+    "category": "4607"
+  },
+  {
+    "name": "Discovery Science",
+    "abbr": "DS",
+    "rank": "B",
+    "category": "4611"
+  },
+  {
+    "name": "DNA Computing and Molecular Programming",
+    "abbr": "DNA",
+    "rank": "B",
+    "category": "4601"
+  },
+  {
+    "name": "Dynamic Languages Symposium",
+    "abbr": "DLS",
+    "rank": "C",
+    "category": "4612"
+  },
+  {
+    "name": "Educational Data Mining",
+    "abbr": "EDM",
+    "rank": "B",
+    "category": "4601"
+  },
+  {
+    "name": "EMAS (merger of DALT, AOSE and PROMAS)",
+    "abbr": "EMAS",
+    "rank": "B",
+    "category": "4602"
+  },
+  {
+    "name": "Empirical Methods in Natural Language Processing",
+    "abbr": "EMNLP",
+    "rank": "A*",
+    "category": "4602"
+  },
+  {
+    "name": "ETHICOMP Conference",
+    "abbr": "ETHICOMP",
+    "rank": "C",
+    "category": "4608"
+  },
+  {
+    "name": "EURO AMERICAN CONFERENCE ON TELEMATICS AND INFORMATION SYSTEMS",
+    "abbr": "EATIS",
+    "rank": "C",
+    "category": "4606"
+  },
+  {
+    "name": "Euro XR International Conference (was Euro VR)",
+    "abbr": "Euro XR",
+    "rank": "C",
+    "category": "4607"
+  },
+  {
+    "name": "EuroConference on Combinatorics, Graph Theory and Applications",
+    "abbr": "EUroComb",
+    "rank": "C",
+    "category": "4613"
+  },
+  {
+    "name": "Eurographics Symposium on Parallel Graphics and Visualization",
+    "abbr": "EGPGV",
+    "rank": "C",
+    "category": "4607"
+  },
+  {
+    "name": "Eurographics/IEEE Symposium on Visualization",
+    "abbr": "EuroVis",
+    "rank": "B",
+    "category": "4607"
+  },
+  {
+    "name": "Euromicro Conference on Real-Time Systems",
+    "abbr": "ECRTS",
+    "rank": "B",
+    "category": "4606"
+  },
+  {
+    "name": "Euromicro Conference on Software Engineering and Advanced Applications",
+    "abbr": "SEAA",
+    "rank": "B",
+    "category": "4612"
+  },
+  {
+    "name": "Euromicro Conference Series on Digital System Design",
+    "abbr": "DSD",
+    "rank": "C",
+    "category": "CSE"
+  },
+  {
+    "name": "Euromicro International Conference on Parallel, Distributed and Network Based Processing",
+    "abbr": "PDP",
+    "rank": "C",
+    "category": "4606"
+  },
+  {
+    "name": "European Association for Computational Linguistics",
+    "abbr": "EACL",
+    "rank": "A",
+    "category": "4602"
+  },
+  {
+    "name": "European Chapter on Combinatorial Optimization",
+    "abbr": "ECCO",
+    "rank": "C",
+    "category": "4613"
+  },
+  {
+    "name": "European Conference on Artificial Intelligence",
+    "abbr": "ECAI",
+    "rank": "A",
+    "category": "4602"
+  },
+  {
+    "name": "European Conference on Computational Biology",
+    "abbr": "ECCB",
+    "rank": "C",
+    "category": "4601"
+  },
+  {
+    "name": "European Conference on Computer Supported Cooperative Work",
+    "abbr": "ECSCW",
+    "rank": "B",
+    "category": "4608"
+  },
+  {
+    "name": "European Conference on Computer Vision",
+    "abbr": "ECCV",
+    "rank": "A*",
+    "category": "4603"
+  },
+  {
+    "name": "European Conference on Digital Government (was European Conference on e-Government ECEG)",
+    "abbr": "ECDG",
+    "rank": "C",
+    "category": "4601"
+  },
+  {
+    "name": "European Conference on Evolutionary Computation in Combinatorial Optimisation",
+    "abbr": "EvoCOP",
+    "rank": "B",
+    "category": "4602"
+  },
+  {
+    "name": "European Conference on Genetic Programming",
+    "abbr": "EUROGP",
+    "rank": "B",
+    "category": "4602"
+  },
+  {
+    "name": "European Conference on Information Retrieval",
+    "abbr": "ECIR",
+    "rank": "A",
+    "category": "4605"
+  },
+  {
+    "name": "European Conference on Machine Learning and Principles and Practice of Knowledge Discovery in Database (PKDD and ECML combined from 2008)",
+    "abbr": "ECML PKDD",
+    "rank": "A",
+    "category": "4611"
+  },
+  {
+    "name": "European Conference on Modelling Foundations and Applications",
+    "abbr": "ECMFA",
+    "rank": "B",
+    "category": "4612"
+  },
+  {
+    "name": "European Conference on Multi-Agent Systems",
+    "abbr": "EUMAS",
+    "rank": "C",
+    "category": "4602"
+  },
+  {
+    "name": "European Conference on Object-Oriented Programming",
+    "abbr": "ECOOP",
+    "rank": "A",
+    "category": "4612"
+  },
+  {
+    "name": "European Conference on Operations Research",
+    "abbr": "EURO",
+    "rank": "C",
+    "category": "4602"
+  },
+  {
+    "name": "European Conference on Software Architecture",
+    "abbr": "ECSA",
+    "rank": "B",
+    "category": "4612"
+  },
+  {
+    "name": "European Conference on Symbolic and Quantitative Approaches to Reasoning with Uncertainty",
+    "abbr": "ECSQARU",
+    "rank": "C",
+    "category": "4602"
+  },
+  {
+    "name": "European Conference on Technology Enhanced Learning",
+    "abbr": "EC-TEL",
+    "rank": "B",
+    "category": "4601"
+  },
+  {
+    "name": "European MPI Users' Group Conference",
+    "abbr": "EuroMPI",
+    "rank": "C",
+    "category": "4606"
+  },
+  {
+    "name": "European SPI",
+    "abbr": "EuroSPI",
+    "rank": "B",
+    "category": "4612"
+  },
+  {
+    "name": "European Symposium on Algorithms",
+    "abbr": "ESA",
+    "rank": "A",
+    "category": "4613"
+  },
+  {
+    "name": "European Symposium on Artificial Neural Networks",
+    "abbr": "ESANN",
+    "rank": "B",
+    "category": "4611"
+  },
+  {
+    "name": "European Symposium on Programming",
+    "abbr": "ESOP",
+    "rank": "A",
+    "category": "4612"
+  },
+  {
+    "name": "European Symposium On Research In Computer Security",
+    "abbr": "ESORICS",
+    "rank": "A",
+    "category": "4604"
+  },
+  {
+    "name": "European Workshop on Computational Geometry",
+    "abbr": "EuroCG",
+    "rank": "C",
+    "category": "4613"
+  },
+  {
+    "name": "European-Japanese Conference on Information Modelling and Knowledge Bases",
+    "abbr": "EJC",
+    "rank": "C",
+    "category": "4605"
+  },
+  {
+    "name": "Eurosys Conference",
+    "abbr": "EuroSys",
+    "rank": "A",
+    "category": "4606"
+  },
+  {
+    "name": "Exploring Modelling Methods in Systems Analysis and Design",
+    "abbr": "EMMSAD",
+    "rank": "C",
+    "category": "4612"
+  },
+  {
+    "name": "Extended Semantic Web Conference (was European Semantic Web Conference)",
+    "abbr": "ESWC",
+    "rank": "B",
+    "category": "4605"
+  },
+  {
+    "name": "Extending Database Technology",
+    "abbr": "EDBT",
+    "rank": "B",
+    "category": "4605"
+  },
+  {
+    "name": "Eye Tracking Research and Applications",
+    "abbr": "ETRA",
+    "rank": "B",
+    "category": "4608"
+  },
+  {
+    "name": "Field Programmable Logic and Applications",
+    "abbr": "FPL",
+    "rank": "B",
+    "category": "CSE"
+  },
+  {
+    "name": "Financial Cryptography and Data Security Conference",
+    "abbr": "FC",
+    "rank": "A",
+    "category": "4604"
+  },
+  {
+    "name": "Flexible Query-Answering Systems",
+    "abbr": "FQAS",
+    "rank": "C",
+    "category": "4605"
+  },
+  {
+    "name": "Formal Methods in Computer-Aided Design",
+    "abbr": "FMCAD",
+    "rank": "B",
+    "category": "4612"
+  },
+  {
+    "name": "Forum on Specification and Design Languages",
+    "abbr": "FDL",
+    "rank": "C",
+    "category": "4612"
+  },
+  {
+    "name": "Foundations of Genetic Algorithms",
+    "abbr": "FOGA",
+    "rank": "A",
+    "category": "4602"
+  },
+  {
+    "name": "Foundations of Software Science and Computational Structures",
+    "abbr": "FOSSACS",
+    "rank": "B",
+    "category": "4613"
+  },
+  {
+    "name": "Frontiers in Education",
+    "abbr": "FIE",
+    "rank": "C",
+    "category": "4608"
+  },
+  {
+    "name": "Fundamental Approaches to Software Engineering",
+    "abbr": "FASE",
+    "rank": "B",
+    "category": "4612"
+  },
+  {
+    "name": "Genetic and Evolutionary Computations",
+    "abbr": "GECCO",
+    "rank": "A",
+    "category": "4602"
+  },
+  {
+    "name": "Geometry Modeling and Processing",
+    "abbr": "GMP",
+    "rank": "C",
+    "category": "4613"
+  },
+  {
+    "name": "GI International Conference on Detection of Intrusions and Malware, and Vulnerability Assessment",
+    "abbr": "DIMVA",
+    "rank": "B",
+    "category": "4604"
+  },
+  {
+    "name": "Graph Drawing",
+    "abbr": "GD",
+    "rank": "A",
+    "category": "4613"
+  },
+  {
+    "name": "Graphics Interface",
+    "abbr": "GI",
+    "rank": "B",
+    "category": "4607"
+  },
+  {
+    "name": "Haskell Workshop",
+    "abbr": "HASKELL",
+    "rank": "C",
+    "category": "4612"
+  },
+  {
+    "name": "Heterogeneity in Computing Workshop",
+    "abbr": "HCW",
+    "rank": "C",
+    "category": "4606"
+  },
+  {
+    "name": "Human System Interaction",
+    "abbr": "HSI",
+    "rank": "C",
+    "category": "4608"
+  },
+  {
+    "name": "Human-Agent Interaction",
+    "abbr": "HAI",
+    "rank": "B",
+    "category": "4608"
+  },
+  {
+    "name": "IADIS International Conference Applied Computing",
+    "abbr": "IADIS AC",
+    "rank": "C",
+    "category": "4601"
+  },
+  {
+    "name": "IberoAmerican Congress on Pattern Recognition",
+    "abbr": "CIARP",
+    "rank": "C",
+    "category": "4603"
+  },
+  {
+    "name": "IEEE Automatic Speech Recognition and Understanding Workshop",
+    "abbr": "ASRU",
+    "rank": "C",
+    "category": "4602"
+  },
+  {
+    "name": "IEEE Bioinformatics and Bioengineering",
+    "abbr": "BIBE",
+    "rank": "C",
+    "category": "4601"
+  },
+  {
+    "name": "IEEE Computer Security Foundations Symposium (was CSFW)",
+    "abbr": "CSF",
+    "rank": "A",
+    "category": "4604"
+  },
+  {
+    "name": "IEEE Conference on Computational Complexity",
+    "abbr": "CCC",
+    "rank": "A",
+    "category": "4613"
+  },
+  {
+    "name": "IEEE Conference on Computer Vision and Pattern Recognition",
+    "abbr": "CVPR",
+    "rank": "A*",
+    "category": "4603"
+  },
+  {
+    "name": "IEEE Conference on Local Computer Networks",
+    "abbr": "LCN",
+    "rank": "B",
+    "category": "4606"
+  },
+  {
+    "name": "IEEE Conference on Systems, Man and Cybernetics",
+    "abbr": "SMC",
+    "rank": "B",
+    "category": "4608"
+  },
+  {
+    "name": "IEEE Conference on Virtual Reality and 3D User Interfaces",
+    "abbr": "VR",
+    "rank": "A*",
+    "category": "4607"
+  },
+  {
+    "name": "IEEE Congress on Evolutionary Computation",
+    "abbr": "CEC",
+    "rank": "B",
+    "category": "4602"
+  },
+  {
+    "name": "IEEE Congress on Services",
+    "abbr": "SERVICES",
+    "rank": "B",
+    "category": "4606"
+  },
+  {
+    "name": "IEEE Consumer Communications and Networking Conference",
+    "abbr": "IEEE CCNC",
+    "rank": "B",
+    "category": "4606"
+  },
+  {
+    "name": "IEEE European Symposium on Security and Privacy",
+    "abbr": "EuroS&P",
+    "rank": "A",
+    "category": "4604"
+  },
+  {
+    "name": "IEEE European Test Symposium",
+    "abbr": "ETS",
+    "rank": "B",
+    "category": "CSE"
+  },
+  {
+    "name": "IEEE Global Engineering Education Conference",
+    "abbr": "EDUCON",
+    "rank": "C",
+    "category": "4601"
+  },
+  {
+    "name": "IEEE Global Internet Symposium",
+    "abbr": "GI",
+    "rank": "C",
+    "category": "4606"
+  },
+  {
+    "name": "IEEE Global Telecommunications Conference",
+    "abbr": "GLOBECOM",
+    "rank": "B",
+    "category": "4606"
+  },
+  {
+    "name": "IEEE Industrial Electronics Society",
+    "abbr": "IECON",
+    "rank": "C",
+    "category": "CSE"
+  },
+  {
+    "name": "IEEE International Conference on Advanced Learning Technologies",
+    "abbr": "ICALT",
+    "rank": "B",
+    "category": "4601"
+  },
+  {
+    "name": "IEEE International Conference on Advanced Video and Signal Based Surveillance",
+    "abbr": "AVSS",
+    "rank": "B",
+    "category": "4603"
+  },
+  {
+    "name": "IEEE International Conference on Automatic Face and Gesture Recognition",
+    "abbr": "FG",
+    "rank": "B",
+    "category": "4603"
+  },
+  {
+    "name": "IEEE International Conference on Big Data",
+    "abbr": "BigData",
+    "rank": "B",
+    "category": "4605"
+  },
+  {
+    "name": "IEEE International Conference on Blockchain and Cryptocurrency",
+    "abbr": "ICBC",
+    "rank": "C",
+    "category": "4606"
+  },
+  {
+    "name": "IEEE International Conference on Cloud Computing",
+    "abbr": "CLOUD",
+    "rank": "B",
+    "category": "4606"
+  },
+  {
+    "name": "IEEE International Conference on Cloud Computing Technology and Science (International Conference on Cloud Computing pre 2010)",
+    "abbr": "CloudCom",
+    "rank": "C",
+    "category": "4606"
+  },
+  {
+    "name": "IEEE International Conference on Cluster Computing",
+    "abbr": "CLUSTER",
+    "rank": "C",
+    "category": "4606"
+  },
+  {
+    "name": "IEEE International Conference on Cognitive Informatics",
+    "abbr": "ICCI",
+    "rank": "C",
+    "category": "4602"
+  },
+  {
+    "name": "IEEE International Conference on Computational Photography",
+    "abbr": "ICCP",
+    "rank": "B",
+    "category": "4603"
+  },
+  {
+    "name": "IEEE International Conference on Computer and Information Technology",
+    "abbr": "CIT",
+    "rank": "C",
+    "category": "46"
+  },
+  {
+    "name": "IEEE International Conference on Computer Communications",
+    "abbr": "INFOCOM",
+    "rank": "A*",
+    "category": "4606"
+  },
+  {
+    "name": "IEEE International Conference on Computer Design",
+    "abbr": "ICCD",
+    "rank": "C",
+    "category": "CSE"
+  },
+  {
+    "name": "IEEE International Conference on Computer Vision",
+    "abbr": "ICCV",
+    "rank": "A*",
+    "category": "4603"
+  },
+  {
+    "name": "IEEE International Conference on Content-Based Multimedia Indexing",
+    "abbr": "CBMI",
+    "rank": "C",
+    "category": "4603"
+  },
+  {
+    "name": "IEEE International Conference on Cybernetics and Intelligent Systems",
+    "abbr": "CIS",
+    "rank": "C",
+    "category": "4602"
+  },
+  {
+    "name": "IEEE International Conference on Data Mining",
+    "abbr": "ICDM",
+    "rank": "A*",
+    "category": "4605"
+  },
+  {
+    "name": "IEEE International Conference on Data Science and Advanced Analytics",
+    "abbr": "DSAA",
+    "rank": "B",
+    "category": "4605"
+  },
+  {
+    "name": "IEEE International Conference on Distributed Computing in Sensor Systems",
+    "abbr": "DCOSS",
+    "rank": "B",
+    "category": "4606"
+  },
+  {
+    "name": "IEEE International Conference on Document Analysis and Recognition",
+    "abbr": "ICDAR",
+    "rank": "A",
+    "category": "4605"
+  },
+  {
+    "name": "IEEE International Conference on e-Science and Grid Computing",
+    "abbr": "e-Science",
+    "rank": "B",
+    "category": "4606"
+  },
+  {
+    "name": "IEEE international conference on ehealth networking applications and services (was International Workshop on Enterprise Networking and Computing in Health Care Industry; changed 2006)",
+    "abbr": "HealthCom",
+    "rank": "C",
+    "category": "4601"
+  },
+  {
+    "name": "IEEE International Conference on Emerging Technologies and Factory Automation",
+    "abbr": "ETFA",
+    "rank": "C",
+    "category": "CSE"
+  },
+  {
+    "name": "IEEE International Conference on Engineering of Complex Computer Systems",
+    "abbr": "ICECCS",
+    "rank": "B",
+    "category": "4612"
+  },
+  {
+    "name": "IEEE International Conference on Fog and Edge Computing",
+    "abbr": "ICFEC",
+    "rank": "C",
+    "category": "4606"
+  },
+  {
+    "name": "IEEE International Conference on Fuzzy Systems",
+    "abbr": "FUZZ-IEEE",
+    "rank": "B",
+    "category": "4602"
+  },
+  {
+    "name": "IEEE International Conference on Global Software Engineering",
+    "abbr": "ICGSE",
+    "rank": "C",
+    "category": "4612"
+  },
+  {
+    "name": "IEEE International Conference on High Performance Computing and Communications",
+    "abbr": "HPCC",
+    "rank": "C",
+    "category": "4606"
+  },
+  {
+    "name": "IEEE International Conference on Image Processing",
+    "abbr": "ICIP",
+    "rank": "B",
+    "category": "4603"
+  },
+  {
+    "name": "IEEE International Conference on Industrial Informatics",
+    "abbr": "INDIN",
+    "rank": "C",
+    "category": "CSE"
+  },
+  {
+    "name": "IEEE International Conference on Intelligence and Security Informatics",
+    "abbr": "ISI",
+    "rank": "C",
+    "category": "4604"
+  },
+  {
+    "name": "IEEE International Conference on Intelligent Systems",
+    "abbr": "IEEE IS",
+    "rank": "C",
+    "category": "4602"
+  },
+  {
+    "name": "IEEE International Conference on Mobile Ad-hoc and Sensor Systems",
+    "abbr": "MASS",
+    "rank": "B",
+    "category": "4606"
+  },
+  {
+    "name": "IEEE International Conference on Multimedia and Expo",
+    "abbr": "ICME",
+    "rank": "A",
+    "category": "4603"
+  },
+  {
+    "name": "IEEE International Conference on Pervasive Computing and Communications",
+    "abbr": "PERCOM",
+    "rank": "A*",
+    "category": "4608"
+  },
+  {
+    "name": "IEEE International Conference on Program Comprehension (previously IWPC, changed in 2006)",
+    "abbr": "ICPC",
+    "rank": "A",
+    "category": "4612"
+  },
+  {
+    "name": "IEEE International Conference on Robot and Human Interactive Communication",
+    "abbr": "RO-MAN",
+    "rank": "B",
+    "category": "4608"
+  },
+  {
+    "name": "IEEE International Conference on Robotics and Automation",
+    "abbr": "ICRA",
+    "rank": "A*",
+    "category": "4602"
+  },
+  {
+    "name": "IEEE International Conference on Sensing, Communication and Networking",
+    "abbr": "SECON",
+    "rank": "B",
+    "category": "4606"
+  },
+  {
+    "name": "IEEE International Conference on Smart Computing",
+    "abbr": "SmartComp",
+    "rank": "B",
+    "category": "4601"
+  },
+  {
+    "name": "IEEE International Conference on Software Analysis, Evolution and Reengineering",
+    "abbr": "SANER",
+    "rank": "A",
+    "category": "4612"
+  },
+  {
+    "name": "IEEE International Conference on Software Maintenance and Evolution (prior to 2014 was ICSM, IEEE International Conference on Software Maintenance)",
+    "abbr": "ICSME",
+    "rank": "A",
+    "category": "4612"
+  },
+  {
+    "name": "IEEE International Conference on Software Services Engineering (previously IEEE International Conference on Services Computing SCC)",
+    "abbr": "IEEE SSE",
+    "rank": "B",
+    "category": "4606"
+  },
+  {
+    "name": "IEEE International Conference on Visual Communications and Image Processing (was SPIE ... pre 2011)",
+    "abbr": "VCIP",
+    "rank": "C",
+    "category": "4603"
+  },
+  {
+    "name": "IEEE International Conference on Web Services",
+    "abbr": "ICWS",
+    "rank": "A",
+    "category": "4606"
+  },
+  {
+    "name": "IEEE International Conference on Wireless and Mobile Computing, Networking and Communications",
+    "abbr": "WiMob",
+    "rank": "B",
+    "category": "4606"
+  },
+  {
+    "name": "IEEE International Enterprise Distributed Object Computing Conference",
+    "abbr": "EDOC",
+    "rank": "B",
+    "category": "4606"
+  },
+  {
+    "name": "IEEE International Geoscience and Remote Sensing Symposium",
+    "abbr": "IGARSS",
+    "rank": "C",
+    "category": "4601"
+  },
+  {
+    "name": "IEEE International Joint Conference on Neural Networks",
+    "abbr": "IJCNN",
+    "rank": "B",
+    "category": "4611"
+  },
+  {
+    "name": "IEEE International Parallel and Distributed Processing Symposium (was IPPS and SPDP)",
+    "abbr": "IPDPS",
+    "rank": "A",
+    "category": "4606"
+  },
+  {
+    "name": "IEEE International Performance Computing and Communications Conference",
+    "abbr": "IPCCC",
+    "rank": "C",
+    "category": "4606"
+  },
+  {
+    "name": "IEEE International Requirements Engineering Conference",
+    "abbr": "RE",
+    "rank": "A",
+    "category": "4612"
+  },
+  {
+    "name": "IEEE International Symposium on a World of Wireless, Mobile and Multimedia Networks",
+    "abbr": "WoWMoM",
+    "rank": "C",
+    "category": "4606"
+  },
+  {
+    "name": "IEEE International Symposium on Adaptive Dynamic Programming and Reinforcement Learning",
+    "abbr": "IEEE ADPRL",
+    "rank": "C",
+    "category": "4611"
+  },
+  {
+    "name": "IEEE International Symposium on Artificial Life",
+    "abbr": "IEEE Alife",
+    "rank": "C",
+    "category": "4602"
+  },
+  {
+    "name": "IEEE International Symposium on Circuits and Systems",
+    "abbr": "ISCAS",
+    "rank": "C",
+    "category": "CSE"
+  },
+  {
+    "name": "IEEE International Symposium on Cluster, Cloud and Grid Computing",
+    "abbr": "CCGRID",
+    "rank": "B",
+    "category": "4606"
+  },
+  {
+    "name": "IEEE International Symposium on Computer-Based Medical Systems",
+    "abbr": "CBMS",
+    "rank": "B",
+    "category": "4601"
+  },
+  {
+    "name": "IEEE International Symposium on Information Theory",
+    "abbr": "ISIT",
+    "rank": "B",
+    "category": "46"
+  },
+  {
+    "name": "IEEE International Symposium on Multimedia",
+    "abbr": "ISM",
+    "rank": "C",
+    "category": "4603"
+  },
+  {
+    "name": "IEEE International Symposium on Network Computing and Applications",
+    "abbr": "NCA",
+    "rank": "B",
+    "category": "4606"
+  },
+  {
+    "name": "IEEE International Symposium on Parallel and Distributed Processing with Applications",
+    "abbr": "ISPA",
+    "rank": "C",
+    "category": "4606"
+  },
+  {
+    "name": "IEEE International Symposium on Performance Analysis of Systems and Software",
+    "abbr": "ISPASS",
+    "rank": "B",
+    "category": "4612"
+  },
+  {
+    "name": "IEEE International Symposium on Personal and Indoor Mobile Radio Conference",
+    "abbr": "PIMRC",
+    "rank": "B",
+    "category": "4606"
+  },
+  {
+    "name": "IEEE International Symposium on Rapid System Prototyping (was IEEE Symposium on Rapid Prototyping)",
+    "abbr": "RSP",
+    "rank": "C",
+    "category": "4612"
+  },
+  {
+    "name": "IEEE International Symposium on Real-Time Distributed Computing",
+    "abbr": "ISORC",
+    "rank": "C",
+    "category": "4606"
+  },
+  {
+    "name": "IEEE International Test Conference",
+    "abbr": "ITC",
+    "rank": "A",
+    "category": "CSE"
+  },
+  {
+    "name": "IEEE International Working Conference on Mining Software Repositories",
+    "abbr": "MSR",
+    "rank": "A",
+    "category": "4612"
+  },
+  {
+    "name": "IEEE International Working Conference on Software Visualisation",
+    "abbr": "VISSOFT",
+    "rank": "B",
+    "category": "4608"
+  },
+  {
+    "name": "IEEE International Working Conference on Source Code Analysis and Manipulation",
+    "abbr": "SCAM",
+    "rank": "C",
+    "category": "4612"
+  },
+  {
+    "name": "IEEE International Workshop on Quality of Service",
+    "abbr": "IWQoS",
+    "rank": "B",
+    "category": "4606"
+  },
+  {
+    "name": "IEEE LAN/MAN Workshop",
+    "abbr": "LANMAN",
+    "rank": "C",
+    "category": "4606"
+  },
+  {
+    "name": "IEEE Network Operations and Management Symposium",
+    "abbr": "NOMS",
+    "rank": "B",
+    "category": "4606"
+  },
+  {
+    "name": "IEEE Pacific Visualization Symposium (was APVIS)",
+    "abbr": "PacificVis",
+    "rank": "B",
+    "category": "4608"
+  },
+  {
+    "name": "IEEE Real-Time and Embedded Technology and Applications Symposium",
+    "abbr": "RTAS",
+    "rank": "A",
+    "category": "4606"
+  },
+  {
+    "name": "IEEE Region 10 Conference",
+    "abbr": "Tencon",
+    "rank": "C",
+    "category": "46"
+  },
+  {
+    "name": "IEEE Software Engineering Workshop",
+    "abbr": "SEW",
+    "rank": "C",
+    "category": "4612"
+  },
+  {
+    "name": "IEEE Swarm Intelligence Symposium",
+    "abbr": "IEEE SIS",
+    "rank": "C",
+    "category": "4602"
+  },
+  {
+    "name": "IEEE Symposium on Computational Intelligence and Data Mining",
+    "abbr": "CIDM",
+    "rank": "C",
+    "category": "4605"
+  },
+  {
+    "name": "IEEE Symposium on Computational Intelligence for Financial Engineering",
+    "abbr": "IEEE CIFEr",
+    "rank": "C",
+    "category": "4601"
+  },
+  {
+    "name": "IEEE Symposium on Computational intelligence for Multimedia Signal and Vision Processing",
+    "abbr": "IEEE CIMSIVP",
+    "rank": "C",
+    "category": "4603"
+  },
+  {
+    "name": "IEEE Symposium on Computational Intelligence for Security and Defence Applications",
+    "abbr": "IEEE CISDA",
+    "rank": "C",
+    "category": "4601"
+  },
+  {
+    "name": "IEEE Symposium on Computational Intelligence in Bioinformatics and Computational Biology",
+    "abbr": "CIBCB",
+    "rank": "C",
+    "category": "4601"
+  },
+  {
+    "name": "IEEE Symposium on Computational Intelligence in Control and Automation",
+    "abbr": "IEEE CICA",
+    "rank": "C",
+    "category": "4602"
+  },
+  {
+    "name": "IEEE Symposium on Computational Intelligence in Cyber Security",
+    "abbr": "IEEE CICS",
+    "rank": "C",
+    "category": "4604"
+  },
+  {
+    "name": "IEEE Symposium on Computer Arithmetic",
+    "abbr": "ARITH",
+    "rank": "C",
+    "category": "4613"
+  },
+  {
+    "name": "IEEE Symposium on Computers and Communications",
+    "abbr": "ISCC",
+    "rank": "C",
+    "category": "4606"
+  },
+  {
+    "name": "IEEE Symposium on Foundations of Computer Science",
+    "abbr": "FOCS",
+    "rank": "A*",
+    "category": "4613"
+  },
+  {
+    "name": "IEEE Symposium on Logic in Computer Science",
+    "abbr": "LICS",
+    "rank": "A*",
+    "category": "4613"
+  },
+  {
+    "name": "IEEE Symposium on Security and Privacy",
+    "abbr": "SP",
+    "rank": "A*",
+    "category": "4604"
+  },
+  {
+    "name": "IEEE Symposium on Visual Languages and Human-Centric Computing (was VL)",
+    "abbr": "VL/HCC",
+    "rank": "B",
+    "category": "4608"
+  },
+  {
+    "name": "IEEE Vehicular Technology Conference",
+    "abbr": "VTC",
+    "rank": "B",
+    "category": "4606"
+  },
+  {
+    "name": "IEEE Visualization",
+    "abbr": "IEEE VIS",
+    "rank": "A",
+    "category": "4608"
+  },
+  {
+    "name": "IEEE Wireless Communications and Networking Conference",
+    "abbr": "WCNC",
+    "rank": "B",
+    "category": "4606"
+  },
+  {
+    "name": "IEEE Workshop on Applications of Computer Vision",
+    "abbr": "WACV",
+    "rank": "A",
+    "category": "4603"
+  },
+  {
+    "name": "IEEE Workshop on High Performance Switching and Routing",
+    "abbr": "HPSR",
+    "rank": "C",
+    "category": "4606"
+  },
+  {
+    "name": "IEEE/ACIS International Conference on Computer and Information Science",
+    "abbr": "ICIS",
+    "rank": "C",
+    "category": "46"
+  },
+  {
+    "name": "IEEE/ACM International Conference on Advances in Social Networks Analysis and Mining",
+    "abbr": "ASONAM",
+    "rank": "B",
+    "category": "4605"
+  },
+  {
+    "name": "IEEE/ACM International Conference on Big Data Computing, Applications and Technologies",
+    "abbr": "BDCAT",
+    "rank": "C",
+    "category": "4611"
+  },
+  {
+    "name": "IEEE/ACM International Conference on Computer-Aided Design",
+    "abbr": "ICCAD",
+    "rank": "A",
+    "category": "CSE"
+  },
+  {
+    "name": "IEEE/ACM International Symposium on Low Power Electronics and Design",
+    "abbr": "ISLPED",
+    "rank": "A",
+    "category": "CSE"
+  },
+  {
+    "name": "IEEE/ACM International Symposium on Mixed and Augmented Reality",
+    "abbr": "ISMAR",
+    "rank": "A*",
+    "category": "4607"
+  },
+  {
+    "name": "IEEE/IFIP International Conference on Dependable Systems and Networks",
+    "abbr": "DSN",
+    "rank": "A",
+    "category": "4606"
+  },
+  {
+    "name": "IEEE/IFIP International Conference on Embedded and Ubiquitous Computing",
+    "abbr": "EUC",
+    "rank": "C",
+    "category": "4606"
+  },
+  {
+    "name": "IEEE/IFIP International Conference on Very Large Scale Integration of System-on-Chip",
+    "abbr": "VLSI-SOC",
+    "rank": "C",
+    "category": "CSE"
+  },
+  {
+    "name": "IEEE/RSJ International Conference on Intelligent Robots and Systems",
+    "abbr": "IROS",
+    "rank": "A",
+    "category": "4602"
+  },
+  {
+    "name": "IEEE/WIC/ACM International Conference on Web Intelligence (previously joint with Intelligent Agent Technology WI-IAT)",
+    "abbr": "WI",
+    "rank": "B",
+    "category": "4602"
+  },
+  {
+    "name": "IFAC Conference on System Structure and Control",
+    "abbr": "SSSC",
+    "rank": "C",
+    "category": "4612"
+  },
+  {
+    "name": "IFAC Symposium on Fault Detection, Supervision and Safety of Technical Processes",
+    "abbr": "SAFEProcess",
+    "rank": "C",
+    "category": "4604"
+  },
+  {
+    "name": "IFIP Information Security & Privacy Conference",
+    "abbr": "IFIP SEC",
+    "rank": "B",
+    "category": "4604"
+  },
+  {
+    "name": "IFIP International Conference on Distributed Applications and Interoperable Systems",
+    "abbr": "DAIS",
+    "rank": "C",
+    "category": "4606"
+  },
+  {
+    "name": "IFIP International Conference on Network and Parallel Computing",
+    "abbr": "NPC",
+    "rank": "C",
+    "category": "4606"
+  },
+  {
+    "name": "IFIP International Conference on Networking",
+    "abbr": "Networking",
+    "rank": "B",
+    "category": "4606"
+  },
+  {
+    "name": "IFIP Joint International Conference on Formal Description Techniques and Protocol Specification, Testing, And Verification",
+    "abbr": "FORTE",
+    "rank": "C",
+    "category": "4612"
+  },
+  {
+    "name": "IFIP TC13 Conference on Human-Computer Interaction",
+    "abbr": "Interact",
+    "rank": "B",
+    "category": "4608"
+  },
+  {
+    "name": "IFIP WG 11.3 Working Conference on Data and Applications Security (also known as DBSEC)",
+    "abbr": "DBSEC",
+    "rank": "B",
+    "category": "4604"
+  },
+  {
+    "name": "IFIP Working Conferences on Virtual Enterprises",
+    "abbr": "PRO-VE",
+    "rank": "C",
+    "category": "4606"
+  },
+  {
+    "name": "IFIP/IEEE International Conference on Performance Evaluation and Modeling in Wired and Wireless Networks",
+    "abbr": "PEMWN",
+    "rank": "C",
+    "category": "4606"
+  },
+  {
+    "name": "IFIP/IEEE International Symposium on Integrated Management (even years sharing with NOMS)",
+    "abbr": "IM",
+    "rank": "B",
+    "category": "4606"
+  },
+  {
+    "name": "IFSA World Congress",
+    "abbr": "IFSA",
+    "rank": "C",
+    "category": "4602"
+  },
+  {
+    "name": "IMA International Conference on Cryptography and Coding",
+    "abbr": "IMACC",
+    "rank": "C",
+    "category": "4604"
+  },
+  {
+    "name": "Inductive Logic Programming",
+    "abbr": "ILP",
+    "rank": "B",
+    "category": "4613"
+  },
+  {
+    "name": "Industrial Simulation Conference",
+    "abbr": "ISC",
+    "rank": "C",
+    "category": "4602"
+  },
+  {
+    "name": "Information Hiding and Multimedia Security Workshop",
+    "abbr": "IH&MMSec",
+    "rank": "C",
+    "category": "4604"
+  },
+  {
+    "name": "Information Integration and Web-based Applications and Services",
+    "abbr": "IIWAS",
+    "rank": "C",
+    "category": "46"
+  },
+  {
+    "name": "Information Security Conference",
+    "abbr": "ISC",
+    "rank": "C",
+    "category": "4604"
+  },
+  {
+    "name": "Information Security Practice and Experience Conference",
+    "abbr": "ISPEC",
+    "rank": "C",
+    "category": "4604"
+  },
+  {
+    "name": "Information Theory Workshop",
+    "abbr": "ITW",
+    "rank": "B",
+    "category": "4613"
+  },
+  {
+    "name": "Information Visualisation Theory and Practice",
+    "abbr": "InfVis",
+    "rank": "C",
+    "category": "4608"
+  },
+  {
+    "name": "Information Visualization in Biomedical Informatics",
+    "abbr": "IVBI",
+    "rank": "C",
+    "category": "4601"
+  },
+  {
+    "name": "Informing Science and Information Technology Education",
+    "abbr": "InSITE",
+    "rank": "C",
+    "category": "4608"
+  },
+  {
+    "name": "Innovations in Theoretical Computer Science",
+    "abbr": "ITCS",
+    "rank": "A",
+    "category": "4613"
+  },
+  {
+    "name": "Innovative Applications in AI",
+    "abbr": "IAAI",
+    "rank": "C",
+    "category": "4602"
+  },
+  {
+    "name": "Int. Workshop on Formal Methods for Industrial Critical Systems",
+    "abbr": "FMICS",
+    "rank": "C",
+    "category": "4612"
+  },
+  {
+    "name": "Integrated Formal Methods",
+    "abbr": "IFM",
+    "rank": "B",
+    "category": "4612"
+  },
+  {
+    "name": "Intelligent Data Analysis",
+    "abbr": "IDA",
+    "rank": "B",
+    "category": "4605"
+  },
+  {
+    "name": "Intelligent Systems in Molecular Biology",
+    "abbr": "ISMB",
+    "rank": "A",
+    "category": "4601"
+  },
+  {
+    "name": "Intelligent Vehicles Conference",
+    "abbr": "IEEE-IV",
+    "rank": "B",
+    "category": "4602"
+  },
+  {
+    "name": "Intelligent Virtual Agents",
+    "abbr": "IVA",
+    "rank": "B",
+    "category": "4602"
+  },
+  {
+    "name": "Intenational Environmental Modelling and Software Society",
+    "abbr": "iEMSs",
+    "rank": "C",
+    "category": "4601"
+  },
+  {
+    "name": "Interaction Design and Children (ACM)",
+    "abbr": "IDC",
+    "rank": "B",
+    "category": "4608"
+  },
+  {
+    "name": "International ACM Conference on Automotive User Interfaces and Interactive Vehicular Applications",
+    "abbr": "Automotive_UI",
+    "rank": "B",
+    "category": "4608"
+  },
+  {
+    "name": "International ACM SIGACCESS Conference on Computers and Accessibility",
+    "abbr": "ASSETS",
+    "rank": "A",
+    "category": "4608"
+  },
+  {
+    "name": "International Colloquium on Automata Languages and Programming",
+    "abbr": "ICALP",
+    "rank": "A*",
+    "category": "4613"
+  },
+  {
+    "name": "International Colloquium on Structural Information and Communication Complexity",
+    "abbr": "SIROCCO",
+    "rank": "B",
+    "category": "4613"
+  },
+  {
+    "name": "International Colloquium on Theoretical Aspects of Computing",
+    "abbr": "ICTAC",
+    "rank": "C",
+    "category": "4613"
+  },
+  {
+    "name": "International Computer Software and Applications Conference",
+    "abbr": "COMPSAC",
+    "rank": "B",
+    "category": "4601"
+  },
+  {
+    "name": "International Computing Education Research Workshop",
+    "abbr": "ICER",
+    "rank": "A",
+    "category": "4608"
+  },
+  {
+    "name": "International Conference Abstract State Machines, Alloy, B, TLA, VDM, and Z (Previously International Conference of B and Z Users, ZB, changed in 2008)",
+    "abbr": "ABZ",
+    "rank": "C",
+    "category": "4612"
+  },
+  {
+    "name": "International Conference and Exhibition on High Performance Computing in the Asia-Pacific Region",
+    "abbr": "HPC Asia",
+    "rank": "C",
+    "category": "4606"
+  },
+  {
+    "name": "International Conference and Workshops on Algorithms and Computation",
+    "abbr": "WALCOM",
+    "rank": "B",
+    "category": "4613"
+  },
+  {
+    "name": "International Conference for High Performance Computing, Networking, Storage and Analysis (was Supercomputing Conference)",
+    "abbr": "SC",
+    "rank": "A",
+    "category": "CSE"
+  },
+  {
+    "name": "International Conference Formal Concept Analysis Conference",
+    "abbr": "ICFCA",
+    "rank": "C",
+    "category": "4613"
+  },
+  {
+    "name": "International Conference in Business Process Management",
+    "abbr": "BPM",
+    "rank": "A",
+    "category": "4612"
+  },
+  {
+    "name": "International Conference of the Immersive Learning Research Network",
+    "abbr": "iLRN",
+    "rank": "C",
+    "category": "4601"
+  },
+  {
+    "name": "International Conference on Advanced and Trusted Computing (was International Conference on Autonomic and Trusted Computing)",
+    "abbr": "ATC",
+    "rank": "C",
+    "category": "4604"
+  },
+  {
+    "name": "International Conference on Advanced Data Mining and Applications",
+    "abbr": "ADMA",
+    "rank": "C",
+    "category": "4605"
+  },
+  {
+    "name": "International Conference on Advanced Information Networking and Applications (was ICOIN)",
+    "abbr": "AINA",
+    "rank": "B",
+    "category": "4606"
+  },
+  {
+    "name": "International Conference on Advanced Information Systems Engineering",
+    "abbr": "CaiSE",
+    "rank": "A",
+    "category": "4605"
+  },
+  {
+    "name": "International Conference on Advances in Computer-Human Interactions",
+    "abbr": "ACHI",
+    "rank": "C",
+    "category": "4608"
+  },
+  {
+    "name": "International Conference on Advances in Mobile Computing and Multimedia",
+    "abbr": "MOMM",
+    "rank": "C",
+    "category": "4606"
+  },
+  {
+    "name": "International Conference on Affective Computing and Intelligent",
+    "abbr": "ACII",
+    "rank": "B",
+    "category": "4608"
+  },
+  {
+    "name": "International Conference on Agents and Artificial Intelligence",
+    "abbr": "ICAART",
+    "rank": "B",
+    "category": "4602"
+  },
+  {
+    "name": "International Conference on AI Engineering – Software Engineering for AI",
+    "abbr": "CAIN",
+    "rank": "B",
+    "category": "4612"
+  },
+  {
+    "name": "International Conference on Algorithms and Architectures for Parallel Processing",
+    "abbr": "ICA3PP",
+    "rank": "C",
+    "category": "4606"
+  },
+  {
+    "name": "International Conference on Algorithms and Complexity (was Italian Conference )",
+    "abbr": "CIAC",
+    "rank": "C",
+    "category": "4613"
+  },
+  {
+    "name": "International Conference on Applications of Evolutionary Computation",
+    "abbr": "EvoApplications",
+    "rank": "B",
+    "category": "4602"
+  },
+  {
+    "name": "International Conference on Applied Cryptography and Network Security",
+    "abbr": "ACNS",
+    "rank": "B",
+    "category": "4604"
+  },
+  {
+    "name": "International Conference on Artificial Intelligence and Law",
+    "abbr": "ICAIL",
+    "rank": "C",
+    "category": "4602"
+  },
+  {
+    "name": "International Conference on Artificial Intelligence and Statistics",
+    "abbr": "AISTATS",
+    "rank": "A",
+    "category": "4611"
+  },
+  {
+    "name": "International Conference on Artificial Intelligence in Education",
+    "abbr": "AIED",
+    "rank": "A",
+    "category": "4601"
+  },
+  {
+    "name": "International Conference on Artificial Intelligence in Medicine",
+    "abbr": "AIME",
+    "rank": "B",
+    "category": "4601"
+  },
+  {
+    "name": "International Conference on Artificial Intelligence in Music, Sound, Art and Design",
+    "abbr": "EvoMUSART",
+    "rank": "C",
+    "category": "4602"
+  },
+  {
+    "name": "International Conference on Artificial Neural Networks",
+    "abbr": "ICANN",
+    "rank": "C",
+    "category": "4611"
+  },
+  {
+    "name": "International Conference on Artificial Reality and Telexistance & Eurographics Symposium on Virtual Environments",
+    "abbr": "EGVE",
+    "rank": "C",
+    "category": "4607"
+  },
+  {
+    "name": "International Conference on Automated Deduction",
+    "abbr": "CADE",
+    "rank": "A",
+    "category": "4602"
+  },
+  {
+    "name": "International Conference on Automated Planning and Scheduling",
+    "abbr": "ICAPS",
+    "rank": "A*",
+    "category": "4602"
+  },
+  {
+    "name": "International Conference on Availability, Reliability and Security",
+    "abbr": "ARES",
+    "rank": "B",
+    "category": "4604"
+  },
+  {
+    "name": "International Conference on Broadband Communications, Networks and Systems",
+    "abbr": "Broadnets",
+    "rank": "C",
+    "category": "4606"
+  },
+  {
+    "name": "International Conference on Case-Based Reasoning",
+    "abbr": "ICCBR",
+    "rank": "C",
+    "category": "4602"
+  },
+  {
+    "name": "International Conference on Cloud Computing and Services Science",
+    "abbr": "CLOSER",
+    "rank": "C",
+    "category": "4606"
+  },
+  {
+    "name": "International Conference on Cloud Engineering",
+    "abbr": "IC2E",
+    "rank": "B",
+    "category": "4606"
+  },
+  {
+    "name": "International Conference on Collaborative Computing: Networks, Applications and Worksharing",
+    "abbr": "CollaborateCom",
+    "rank": "C",
+    "category": "4606"
+  },
+  {
+    "name": "International Conference on Communication Systems and Applications",
+    "abbr": "ICCSA",
+    "rank": "C",
+    "category": "4606"
+  },
+  {
+    "name": "International Conference on Compiler Construction",
+    "abbr": "CC",
+    "rank": "B",
+    "category": "4606"
+  },
+  {
+    "name": "International Conference on Complex, Intelligent and Software Intensive Systems",
+    "abbr": "CISIS",
+    "rank": "C",
+    "category": "4606"
+  },
+  {
+    "name": "International Conference on Complexity, Future Information Systems and Risk",
+    "abbr": "COMPLEXIS",
+    "rank": "C",
+    "category": "4613"
+  },
+  {
+    "name": "International Conference on Computability and Complexity in Analysis",
+    "abbr": "CCA",
+    "rank": "C",
+    "category": "4613"
+  },
+  {
+    "name": "International Conference on Computational Collective Intelligence",
+    "abbr": "ICCCI",
+    "rank": "B",
+    "category": "4602"
+  },
+  {
+    "name": "International Conference on Computational Creativity",
+    "abbr": "ICCC",
+    "rank": "C",
+    "category": "46"
+  },
+  {
+    "name": "International Conference on Computational Linguistics",
+    "abbr": "COLING",
+    "rank": "B",
+    "category": "4602"
+  },
+  {
+    "name": "International Conference on Computational Models of Argument",
+    "abbr": "COMMA",
+    "rank": "C",
+    "category": "4602"
+  },
+  {
+    "name": "International Conference on Computational Molecular Biology",
+    "abbr": "RECOMB",
+    "rank": "B",
+    "category": "4601"
+  },
+  {
+    "name": "International Conference on Computational Science and its Applications",
+    "abbr": "ICCSA",
+    "rank": "C",
+    "category": "46"
+  },
+  {
+    "name": "International Conference on Computer Analysis of Images and Patterns",
+    "abbr": "CAIP",
+    "rank": "C",
+    "category": "4603"
+  },
+  {
+    "name": "International Conference on Computer Communication and Networks",
+    "abbr": "ICCCN",
+    "rank": "B",
+    "category": "4606"
+  },
+  {
+    "name": "International Conference on Computer Safety, Reliability and Security",
+    "abbr": "SAFECOMP",
+    "rank": "B",
+    "category": "4604"
+  },
+  {
+    "name": "International Conference on Computer Supported Cooperative Work in Design",
+    "abbr": "CSCWD",
+    "rank": "C",
+    "category": "4608"
+  },
+  {
+    "name": "International Conference on Computer Supported Education",
+    "abbr": "CSEDU",
+    "rank": "B",
+    "category": "4608"
+  },
+  {
+    "name": "International Conference on Computer Vision Systems",
+    "abbr": "ICVS",
+    "rank": "C",
+    "category": "4603"
+  },
+  {
+    "name": "International Conference on Computer-Human Interaction Research and Applications",
+    "abbr": "CHIRA",
+    "rank": "C",
+    "category": "4608"
+  },
+  {
+    "name": "International Conference on Computers Helping People with Special Needs",
+    "abbr": "ICCHP",
+    "rank": "C",
+    "category": "4601"
+  },
+  {
+    "name": "International Conference on Computers in Education",
+    "abbr": "ICCE",
+    "rank": "C",
+    "category": "4601"
+  },
+  {
+    "name": "International Conference on Computing and Informatics",
+    "abbr": "ICOCI",
+    "rank": "C",
+    "category": "46"
+  },
+  {
+    "name": "International Conference on Conceptual Modelling",
+    "abbr": "ER",
+    "rank": "A",
+    "category": "4605"
+  },
+  {
+    "name": "International Conference on Concurrency Theory",
+    "abbr": "CONCUR",
+    "rank": "B",
+    "category": "4613"
+  },
+  {
+    "name": "International Conference on Control, Automation, Robotics and Vision",
+    "abbr": "ICARCV",
+    "rank": "C",
+    "category": "4602"
+  },
+  {
+    "name": "International Conference on Control, Decision and Information Technologies",
+    "abbr": "CoDIT",
+    "rank": "C",
+    "category": "4612"
+  },
+  {
+    "name": "International Conference on Cooperative and Human Aspects of Software Engineering",
+    "abbr": "CHASE",
+    "rank": "B",
+    "category": "4608"
+  },
+  {
+    "name": "International Conference on Cooperative Information Systems",
+    "abbr": "CoopIS",
+    "rank": "B",
+    "category": "4608"
+  },
+  {
+    "name": "International Conference on Coordination Models and Languages",
+    "abbr": "Coordination",
+    "rank": "C",
+    "category": "4606"
+  },
+  {
+    "name": "International Conference on Cryptology and Network Security",
+    "abbr": "CANS",
+    "rank": "B",
+    "category": "4604"
+  },
+  {
+    "name": "International Conference on Cyberworlds (was International Symposium on Cyberworlds)",
+    "abbr": "CW",
+    "rank": "C",
+    "category": "4607"
+  },
+  {
+    "name": "International Conference on Data Engineering",
+    "abbr": "ICDE",
+    "rank": "A*",
+    "category": "4605"
+  },
+  {
+    "name": "International Conference on Data Science, Technology and Applications",
+    "abbr": "DATA",
+    "rank": "C",
+    "category": "4605"
+  },
+  {
+    "name": "International Conference on Database and Expert Systems Applications",
+    "abbr": "DEXA",
+    "rank": "C",
+    "category": "4605"
+  },
+  {
+    "name": "International Conference on Database Systems for Advanced Applications",
+    "abbr": "DASFAA",
+    "rank": "B",
+    "category": "4605"
+  },
+  {
+    "name": "International Conference on Database Theory",
+    "abbr": "ICDT",
+    "rank": "A",
+    "category": "4605"
+  },
+  {
+    "name": "International Conference on Dependable, Autonomic and Secure Computing",
+    "abbr": "DASC",
+    "rank": "C",
+    "category": "4604"
+  },
+  {
+    "name": "International Conference on Digital Society",
+    "abbr": "ICDS",
+    "rank": "C",
+    "category": "4601"
+  },
+  {
+    "name": "International Conference on Distributed Computing Systems",
+    "abbr": "ICDCS",
+    "rank": "A",
+    "category": "4606"
+  },
+  {
+    "name": "International Conference on Dublin Core and Metadata Applications",
+    "abbr": "DC",
+    "rank": "C",
+    "category": "4605"
+  },
+  {
+    "name": "International Conference on Electronic Commerce",
+    "abbr": "ICEC",
+    "rank": "C",
+    "category": "4601"
+  },
+  {
+    "name": "International Conference on Embedded and Real Time Computing Systems and Applications",
+    "abbr": "RTCSA",
+    "rank": "B",
+    "category": "4606"
+  },
+  {
+    "name": "International Conference on Embedded Wireless Systems and Networks (wasEuropean Conference on Wireless Sensor Networks)",
+    "abbr": "EWSN",
+    "rank": "B",
+    "category": "4606"
+  },
+  {
+    "name": "International Conference on Engineering Applications of Neural Networks",
+    "abbr": "EANN",
+    "rank": "C",
+    "category": "4611"
+  },
+  {
+    "name": "International Conference on Entertainment Computing",
+    "abbr": "ICEC",
+    "rank": "C",
+    "category": "4607"
+  },
+  {
+    "name": "International Conference on Evaluation and Assessment in Software Engineering",
+    "abbr": "EASE",
+    "rank": "A",
+    "category": "4612"
+  },
+  {
+    "name": "International Conference on Evaluation of Novel Approaches to Software Engineering",
+    "abbr": "ENASE",
+    "rank": "B",
+    "category": "4612"
+  },
+  {
+    "name": "International Conference on Evolutionary Multi-Criterion Optimization",
+    "abbr": "EMO",
+    "rank": "C",
+    "category": "4602"
+  },
+  {
+    "name": "International Conference on Factory Communication Systems",
+    "abbr": "WFCS",
+    "rank": "C",
+    "category": "CSE"
+  },
+  {
+    "name": "International Conference on Formal Engineering Methods",
+    "abbr": "ICFEM",
+    "rank": "C",
+    "category": "4612"
+  },
+  {
+    "name": "International Conference on Formal Methods and Models for Co-Design",
+    "abbr": "MEMOCODE",
+    "rank": "C",
+    "category": "4612"
+  },
+  {
+    "name": "International Conference on Formal Ontology in Information Systems",
+    "abbr": "FOIS",
+    "rank": "C",
+    "category": "4602"
+  },
+  {
+    "name": "International Conference on Formal Structures for Computation and Deduction",
+    "abbr": "FSCD",
+    "rank": "B",
+    "category": "4613"
+  },
+  {
+    "name": "International Conference on Frontiers of Handwriting Recognition",
+    "abbr": "ICFHR",
+    "rank": "B",
+    "category": "4603"
+  },
+  {
+    "name": "International Conference on Functional Programming",
+    "abbr": "ICFP",
+    "rank": "A",
+    "category": "4612"
+  },
+  {
+    "name": "International Conference on Generative Programming and Component Engineering",
+    "abbr": "GPCE",
+    "rank": "B",
+    "category": "4612"
+  },
+  {
+    "name": "International Conference on Graph Transformations",
+    "abbr": "ICGT",
+    "rank": "B",
+    "category": "4613"
+  },
+  {
+    "name": "International Conference on Green, Pervasive and Cloud Computing (was Grid and Pervasive Computing)",
+    "abbr": "GPC",
+    "rank": "C",
+    "category": "4606"
+  },
+  {
+    "name": "International Conference on Heterogeneous Networking for Quality, Reliability, Security and Robustness (was International Conference on Quality of Service in Heterogeneous Wired/Wireless Networks)",
+    "abbr": "Qshine",
+    "rank": "C",
+    "category": "4606"
+  },
+  {
+    "name": "International Conference on Human Factors in Computing Systems",
+    "abbr": "CHI",
+    "rank": "A*",
+    "category": "4608"
+  },
+  {
+    "name": "International Conference on Human-Computer Interaction with Mobile Devices and Services",
+    "abbr": "MobileHCI",
+    "rank": "B",
+    "category": "4608"
+  },
+  {
+    "name": "International Conference on Hybrid Intelligent Systems",
+    "abbr": "HIS",
+    "rank": "C",
+    "category": "4602"
+  },
+  {
+    "name": "International Conference on Image and Signal Processing",
+    "abbr": "ICISP",
+    "rank": "C",
+    "category": "4603"
+  },
+  {
+    "name": "International Conference on Image Processing Applications and Systems",
+    "abbr": "IPAS",
+    "rank": "C",
+    "category": "4603"
+  },
+  {
+    "name": "International Conference on Implementation and Application of Automata",
+    "abbr": "CIAA",
+    "rank": "C",
+    "category": "4613"
+  },
+  {
+    "name": "International Conference on Indoor Positioning and Indoor Navigation",
+    "abbr": "IPIN",
+    "rank": "C",
+    "category": "4606"
+  },
+  {
+    "name": "International Conference on Industrial and Engineering Applications of Artificial Intelligence and Expert Systems",
+    "abbr": "IEA/AIE",
+    "rank": "C",
+    "category": "4602"
+  },
+  {
+    "name": "International Conference on Informatics & Data-Driven Medicine",
+    "abbr": "IDDM",
+    "rank": "C",
+    "category": "4611"
+  },
+  {
+    "name": "International Conference on Informatics in Control, Automation and Robotics",
+    "abbr": "ICINCO",
+    "rank": "C",
+    "category": "4602"
+  },
+  {
+    "name": "International Conference on Information and Communication Technologies and Development",
+    "abbr": "ICTD",
+    "rank": "C",
+    "category": "4601"
+  },
+  {
+    "name": "International Conference on Information and Communication Technologies for Ageing Well and e-Health",
+    "abbr": "ICT4AWE",
+    "rank": "C",
+    "category": "4601"
+  },
+  {
+    "name": "International Conference on Information and Communication Technologies in Tourism",
+    "abbr": "ENTER",
+    "rank": "C",
+    "category": "4601"
+  },
+  {
+    "name": "International Conference on Information and Communications Security",
+    "abbr": "ICICS",
+    "rank": "C",
+    "category": "4604"
+  },
+  {
+    "name": "International Conference on Information Fusion",
+    "abbr": "FUSION",
+    "rank": "C",
+    "category": "4605"
+  },
+  {
+    "name": "International Conference on Information Processing and Management of Uncertainty",
+    "abbr": "IPMU",
+    "rank": "C",
+    "category": "4605"
+  },
+  {
+    "name": "International Conference on Information Security and Cryptography",
+    "abbr": "SECRYPT",
+    "rank": "C",
+    "category": "4604"
+  },
+  {
+    "name": "International Conference on Information Systems Security and Privacy",
+    "abbr": "ICISSP",
+    "rank": "C",
+    "category": "4604"
+  },
+  {
+    "name": "International Conference on Information Visualisation",
+    "abbr": "IV",
+    "rank": "C",
+    "category": "4608"
+  },
+  {
+    "name": "International Conference on Innovations for Community Services (was Innovative Internet Computer Systems IICS until 2014)",
+    "abbr": "I4CS",
+    "rank": "C",
+    "category": "4601"
+  },
+  {
+    "name": "International Conference on Integration of Artificial Intelligence and Operations Research Techniques in Constraint Programming for Combinatorial Optimization Problems",
+    "abbr": "CPAIOR",
+    "rank": "B",
+    "category": "4602"
+  },
+  {
+    "name": "International Conference on Intelligent Data Engineering and Automated Learning",
+    "abbr": "IDEAL",
+    "rank": "C",
+    "category": "46"
+  },
+  {
+    "name": "International Conference on Intelligent Software Methodologies, Tools, and Techniques (was International Conference on Software Methods and Tools)",
+    "abbr": "SoMeT",
+    "rank": "C",
+    "category": "4612"
+  },
+  {
+    "name": "International Conference on Intelligent Systems Designs and Applications",
+    "abbr": "ISDA",
+    "rank": "C",
+    "category": "4602"
+  },
+  {
+    "name": "International Conference on Intelligent Text Processing and Computational Linguistics",
+    "abbr": "CICLING",
+    "rank": "C",
+    "category": "4602"
+  },
+  {
+    "name": "International Conference on Intelligent Tutoring Systems",
+    "abbr": "ITS",
+    "rank": "B",
+    "category": "4601"
+  },
+  {
+    "name": "International Conference on Intelligent User Interfaces",
+    "abbr": "IUI",
+    "rank": "A",
+    "category": "4608"
+  },
+  {
+    "name": "International Conference on Interactive Digital Storytelling (2008 merger of 'ICVS International Conference on Virtual Storytelling' and 'TIDSE Technology for Interactive Digital Storytelling')",
+    "abbr": "ICIDS",
+    "rank": "C",
+    "category": "4607"
+  },
+  {
+    "name": "International Conference on Internet and Web Applications and Services",
+    "abbr": "ICIW",
+    "rank": "C",
+    "category": "4606"
+  },
+  {
+    "name": "International Conference on Internet Computing in Science and Engineering",
+    "abbr": "ICICSE",
+    "rank": "C",
+    "category": "4606"
+  },
+  {
+    "name": "International Conference on Internet Monitoring and Protection",
+    "abbr": "ICIMP",
+    "rank": "C",
+    "category": "4604"
+  },
+  {
+    "name": "International Conference on Internet of Things, Big Data and Security",
+    "abbr": "IoTBDS",
+    "rank": "C",
+    "category": "4604"
+  },
+  {
+    "name": "International Conference on Knowledge Engineering and Knowledge Management",
+    "abbr": "EKAW",
+    "rank": "B",
+    "category": "4605"
+  },
+  {
+    "name": "International Conference on Knowledge Engineering and Ontology Development",
+    "abbr": "KEOD",
+    "rank": "C",
+    "category": "4605"
+  },
+  {
+    "name": "International Conference on Knowledge Science, Engineering and Management",
+    "abbr": "KSEM",
+    "rank": "C",
+    "category": "4602"
+  },
+  {
+    "name": "International Conference on Knowledge-Based and Intelligent Information and Engineering Systems",
+    "abbr": "KES",
+    "rank": "B",
+    "category": "4602"
+  },
+  {
+    "name": "International Conference on Language and Automata Theory and Applications",
+    "abbr": "LATA",
+    "rank": "C",
+    "category": "4613"
+  },
+  {
+    "name": "International Conference on Learning Analytics and Knowledge",
+    "abbr": "LAK",
+    "rank": "A",
+    "category": "4608"
+  },
+  {
+    "name": "International Conference on Learning Representations",
+    "abbr": "ICLR",
+    "rank": "A*",
+    "category": "4611"
+  },
+  {
+    "name": "International Conference on Legal Knowledge and Information Systems",
+    "abbr": "JURIX",
+    "rank": "C",
+    "category": "4601"
+  },
+  {
+    "name": "International Conference on Logic Programming",
+    "abbr": "ICLP",
+    "rank": "B",
+    "category": "4613"
+  },
+  {
+    "name": "International Conference on Logic Programming and Non-monotonic Reasoning",
+    "abbr": "LPNMR",
+    "rank": "B",
+    "category": "4602"
+  },
+  {
+    "name": "International Conference on Machine Learning",
+    "abbr": "ICML",
+    "rank": "A*",
+    "category": "4611"
+  },
+  {
+    "name": "International Conference on Machine Learning and Applications",
+    "abbr": "ICMLA",
+    "rank": "C",
+    "category": "4611"
+  },
+  {
+    "name": "International Conference on Machine Vision",
+    "abbr": "ICMV",
+    "rank": "C",
+    "category": "4603"
+  },
+  {
+    "name": "International Conference on Managed Programming Languages and Runtimes (was ManLang and previously Principles and Practice of Programming in Java: PPPJ)",
+    "abbr": "MPLR",
+    "rank": "C",
+    "category": "4612"
+  },
+  {
+    "name": "International Conference on Management of Digital EcoSystems",
+    "abbr": "MEDES",
+    "rank": "C",
+    "category": "4606"
+  },
+  {
+    "name": "International Conference on Mathematical Foundations of Programming Semantics",
+    "abbr": "MFPS",
+    "rank": "B",
+    "category": "4613"
+  },
+  {
+    "name": "International Conference on Mobile and Ubiquitous Systems: Networks and Services",
+    "abbr": "Mobiquitous",
+    "rank": "C",
+    "category": "4606"
+  },
+  {
+    "name": "International Conference on Mobile Data Management",
+    "abbr": "MDM",
+    "rank": "B",
+    "category": "4605"
+  },
+  {
+    "name": "International Conference on Mobile Ubiquitous Computing, Systems, Services and Technologies",
+    "abbr": "UBICOMM",
+    "rank": "C",
+    "category": "4606"
+  },
+  {
+    "name": "International Conference on Model and Data Engineering",
+    "abbr": "MEDI",
+    "rank": "C",
+    "category": "4605"
+  },
+  {
+    "name": "International Conference on Model Driven Engineering Languages and Systems (Previously UML, changed in 2005)",
+    "abbr": "MODELS",
+    "rank": "A",
+    "category": "4612"
+  },
+  {
+    "name": "International Conference on Model-Driven Engineering and Software Development",
+    "abbr": "MODELSWARD",
+    "rank": "C",
+    "category": "4606"
+  },
+  {
+    "name": "International Conference on Modelling and Simulation",
+    "abbr": "ECMS",
+    "rank": "C",
+    "category": "4602"
+  },
+  {
+    "name": "International Conference on Modelling Decisions for Artificial Intelligence",
+    "abbr": "MDAI",
+    "rank": "B",
+    "category": "4602"
+  },
+  {
+    "name": "International Conference on Multimedia Modelling",
+    "abbr": "MMM",
+    "rank": "B",
+    "category": "4603"
+  },
+  {
+    "name": "International Conference on Multimedia Retrieval (previously MIR)",
+    "abbr": "ICMR",
+    "rank": "B",
+    "category": "4603"
+  },
+  {
+    "name": "International Conference on Multimodal Interaction (was International Conference on Multimodal Interfaces)",
+    "abbr": "ICMI",
+    "rank": "B",
+    "category": "4608"
+  },
+  {
+    "name": "International Conference on Network and Service Management (amalgamation of DSOM and related workshops from 2010)",
+    "abbr": "CNSM",
+    "rank": "B",
+    "category": "4606"
+  },
+  {
+    "name": "International Conference on network and System Security",
+    "abbr": "NSS",
+    "rank": "B",
+    "category": "4604"
+  },
+  {
+    "name": "International Conference on Network Protocols",
+    "abbr": "ICNP",
+    "rank": "B",
+    "category": "4606"
+  },
+  {
+    "name": "International Conference on Network Softwarization",
+    "abbr": "NetSoft",
+    "rank": "B",
+    "category": "4606"
+  },
+  {
+    "name": "International Conference on Neural Information Processing",
+    "abbr": "ICONIP",
+    "rank": "B",
+    "category": "4611"
+  },
+  {
+    "name": "International Conference on Neurosymbolic Learning and Reasoning",
+    "abbr": "NeSy",
+    "rank": "C",
+    "category": "4602"
+  },
+  {
+    "name": "International Conference on Operations Research and Enterprise Systems",
+    "abbr": "ICORES",
+    "rank": "C",
+    "category": "4602"
+  },
+  {
+    "name": "International Conference on Optimization: Techniques And Applications",
+    "abbr": "ICOTA",
+    "rank": "C",
+    "category": "4602"
+  },
+  {
+    "name": "International Conference on Pairing-based Cryptography",
+    "abbr": "Pairing",
+    "rank": "C",
+    "category": "4604"
+  },
+  {
+    "name": "International Conference on Parallel and Distributed Computing, Applications and Technologies",
+    "abbr": "PDCAT",
+    "rank": "C",
+    "category": "4606"
+  },
+  {
+    "name": "International Conference on Parallel and Distributed Systems",
+    "abbr": "ICPADS",
+    "rank": "B",
+    "category": "4606"
+  },
+  {
+    "name": "International Conference on Parallel Architecture and Compilation Techniques",
+    "abbr": "PACT",
+    "rank": "B",
+    "category": "4606"
+  },
+  {
+    "name": "International Conference on Parallel Processing",
+    "abbr": "ICPP",
+    "rank": "B",
+    "category": "4606"
+  },
+  {
+    "name": "International Conference on Pattern Recognition",
+    "abbr": "ICPR",
+    "rank": "B",
+    "category": "4603"
+  },
+  {
+    "name": "International Conference on Pattern Recognition Applications and Methods",
+    "abbr": "ICPRAM",
+    "rank": "C",
+    "category": "4603"
+  },
+  {
+    "name": "International Conference on Persuasive Technology",
+    "abbr": "Persuasive",
+    "rank": "B",
+    "category": "0806"
+  },
+  {
+    "name": "International Conference on Practice and Theory in Public Key Cryptography",
+    "abbr": "PKC",
+    "rank": "B",
+    "category": "4604"
+  },
+  {
+    "name": "International Conference on Principles and Practice of Constraint Programming",
+    "abbr": "CP",
+    "rank": "A",
+    "category": "4602"
+  },
+  {
+    "name": "International Conference on Principles and Practice of Declarative Programming",
+    "abbr": "PPDP",
+    "rank": "C",
+    "category": "4613"
+  },
+  {
+    "name": "International Conference on Principles of Distributed Systems",
+    "abbr": "OPODIS",
+    "rank": "B",
+    "category": "4606"
+  },
+  {
+    "name": "International Conference on Principles of Practice in Multi-Agent Systems (prior to 2009 was Pacific Rim International Workshop on Multi-Agents)",
+    "abbr": "PRIMA",
+    "rank": "B",
+    "category": "4602"
+  },
+  {
+    "name": "International Conference on Probabilistic, Combinatorial, and Asymptotic Methods in the Analysis of Algorithms (was Conference on Analysis of Algorithms)",
+    "abbr": "AofA",
+    "rank": "C",
+    "category": "4613"
+  },
+  {
+    "name": "International Conference on Process Mining",
+    "abbr": "ICPM",
+    "rank": "B",
+    "category": "4605"
+  },
+  {
+    "name": "International Conference on Provable Security",
+    "abbr": "ProvSec",
+    "rank": "C",
+    "category": "4604"
+  },
+  {
+    "name": "International Conference on Quality of Multimedia Experience",
+    "abbr": "QoMEX",
+    "rank": "B",
+    "category": "4608"
+  },
+  {
+    "name": "International Conference on Relational and AlgebraicMethods in Computer Science (was International Conference on Relational Methods in Computer Science RelMiCS)",
+    "abbr": "RAMiCS",
+    "rank": "C",
+    "category": "4613"
+  },
+  {
+    "name": "International Conference on Research Challenges in Information Science",
+    "abbr": "RCIS",
+    "rank": "B",
+    "category": "46"
+  },
+  {
+    "name": "International Conference on Reversible Computation",
+    "abbr": "RC",
+    "rank": "C",
+    "category": "4613"
+  },
+  {
+    "name": "International Conference on Risks and Security of Internet and Systems",
+    "abbr": "CRiSIS",
+    "rank": "C",
+    "category": "4604"
+  },
+  {
+    "name": "International Conference on Runtime Verification (was workshop pre 2010)",
+    "abbr": "RV",
+    "rank": "B",
+    "category": "4612"
+  },
+  {
+    "name": "International Conference on Scientific and Statistical Data Base Management",
+    "abbr": "SSDBM",
+    "rank": "B",
+    "category": "4605"
+  },
+  {
+    "name": "International Conference on Security and Privacy for Communication Networks",
+    "abbr": "SecureComm",
+    "rank": "C",
+    "category": "4604"
+  },
+  {
+    "name": "International Conference on Security of Information and Networks",
+    "abbr": "SIN",
+    "rank": "C",
+    "category": "4604"
+  },
+  {
+    "name": "International Conference on Sequences and their Applications",
+    "abbr": "SETA",
+    "rank": "C",
+    "category": "4604"
+  },
+  {
+    "name": "International Conference on Service Oriented Computing",
+    "abbr": "ICSOC",
+    "rank": "A",
+    "category": "4606"
+  },
+  {
+    "name": "International Conference on Similarity Search and Applications",
+    "abbr": "SISAP",
+    "rank": "B",
+    "category": "4605"
+  },
+  {
+    "name": "International Conference on Simulation and Modeling Methodologies, Technologies and Applications",
+    "abbr": "SIMULTECH",
+    "rank": "C",
+    "category": "4606"
+  },
+  {
+    "name": "International Conference on Smart homes and health Telematics",
+    "abbr": "ICOST",
+    "rank": "C",
+    "category": "4601"
+  },
+  {
+    "name": "International Conference on Software and Data Technologies",
+    "abbr": "ICSoft",
+    "rank": "C",
+    "category": "4612"
+  },
+  {
+    "name": "International Conference on Software and System Processes (was ICSP prior to 2011)",
+    "abbr": "ICSSP",
+    "rank": "B",
+    "category": "4612"
+  },
+  {
+    "name": "International Conference on Software Architecture (was previously WICSA)",
+    "abbr": "ICSA",
+    "rank": "A",
+    "category": "4612"
+  },
+  {
+    "name": "International Conference on Software Engineering",
+    "abbr": "ICSE",
+    "rank": "A*",
+    "category": "4612"
+  },
+  {
+    "name": "International Conference on Software Engineering Advances",
+    "abbr": "ICSEA",
+    "rank": "C",
+    "category": "4612"
+  },
+  {
+    "name": "International Conference on Software Engineering and Formal Methods",
+    "abbr": "SEFM",
+    "rank": "B",
+    "category": "4612"
+  },
+  {
+    "name": "International Conference on Software Engineering and Knowledge Engineering",
+    "abbr": "SEKE",
+    "rank": "C",
+    "category": "4612"
+  },
+  {
+    "name": "International Conference on Software Engineering, Artificial Intelligence, Networking and Parallel/Distributed Computing",
+    "abbr": "SNPD",
+    "rank": "C",
+    "category": "4612"
+  },
+  {
+    "name": "International Conference on Software Language Engineering",
+    "abbr": "SLE",
+    "rank": "B",
+    "category": "4612"
+  },
+  {
+    "name": "International Conference on Software Quality Management",
+    "abbr": "SQM",
+    "rank": "C",
+    "category": "4612"
+  },
+  {
+    "name": "International Conference on Software Reuse",
+    "abbr": "ICSR",
+    "rank": "B",
+    "category": "4612"
+  },
+  {
+    "name": "International Conference on Software Testing, Verification and Validation",
+    "abbr": "ICST",
+    "rank": "A",
+    "category": "4612"
+  },
+  {
+    "name": "International Conference on Systems Engineering",
+    "abbr": "ICSEng",
+    "rank": "C",
+    "category": "46"
+  },
+  {
+    "name": "International Conference on Technical Debt",
+    "abbr": "TechDebt",
+    "rank": "B",
+    "category": "4612"
+  },
+  {
+    "name": "International Conference on Testing Software and Systems",
+    "abbr": "ICTSS",
+    "rank": "C",
+    "category": "4612"
+  },
+  {
+    "name": "International Conference on Tests and Proofs",
+    "abbr": "TAP",
+    "rank": "C",
+    "category": "4612"
+  },
+  {
+    "name": "International Conference on the Application and Theory of Petri Nets and Concurrency",
+    "abbr": "Petri Nets",
+    "rank": "B",
+    "category": "4606"
+  },
+  {
+    "name": "International Conference on the Foundations of Digital Games",
+    "abbr": "FDG",
+    "rank": "C",
+    "category": "4607"
+  },
+  {
+    "name": "International Conference on the Principles of Knowledge Representation and Reasoning",
+    "abbr": "KR",
+    "rank": "A*",
+    "category": "4602"
+  },
+  {
+    "name": "International Conference on the Simulation and Synthesis of Living Systems",
+    "abbr": "ALIFE",
+    "rank": "C",
+    "category": "4602"
+  },
+  {
+    "name": "International Conference on the Statistical Analysis of Textual Data",
+    "abbr": "JADT",
+    "rank": "C",
+    "category": "4602"
+  },
+  {
+    "name": "International Conference on the Theory and Application of Cryptographic Techniques",
+    "abbr": "EuroCrypt",
+    "rank": "A*",
+    "category": "4604"
+  },
+  {
+    "name": "International Conference on the Theory and Application of Cryptology and Information Security",
+    "abbr": "ASIACRYPT",
+    "rank": "A",
+    "category": "4604"
+  },
+  {
+    "name": "International Conference on Theorem Proving with Analytic Tableaux and Related Methods",
+    "abbr": "TABLEAUX",
+    "rank": "B",
+    "category": "4613"
+  },
+  {
+    "name": "International Conference on Theory and Applications of Satisfiability Testing",
+    "abbr": "SAT",
+    "rank": "A",
+    "category": "4602"
+  },
+  {
+    "name": "International Conference on Theory and Practice of Digital Libraries (was ECDL until 2010)",
+    "abbr": "TPDL",
+    "rank": "B",
+    "category": "4605"
+  },
+  {
+    "name": "International Conference on Tools with Artificial Intelligence",
+    "abbr": "ICTAI",
+    "rank": "B",
+    "category": "4602"
+  },
+  {
+    "name": "International Conference on Trust, Privacy and Security in Digital Business",
+    "abbr": "TrustBus",
+    "rank": "B",
+    "category": "4604"
+  },
+  {
+    "name": "International Conference on Trust, Security and Privacy in Computing and Communications",
+    "abbr": "TrustCom",
+    "rank": "B",
+    "category": "4604"
+  },
+  {
+    "name": "International Conference on Ubiquitous Intelligence and Computing",
+    "abbr": "UIC",
+    "rank": "C",
+    "category": "4606"
+  },
+  {
+    "name": "International Conference on Unconventional Computation and Natural Computation (was International Conference on Unconventional Computation)",
+    "abbr": "UC",
+    "rank": "C",
+    "category": "4613"
+  },
+  {
+    "name": "International Conference on User Modelling, Adaptation, and Personalization (was AH and UM)",
+    "abbr": "UMAP",
+    "rank": "A",
+    "category": "4608"
+  },
+  {
+    "name": "International Conference on Vehicle Technology and Intelligent Transport Systems",
+    "abbr": "VEHITS",
+    "rank": "C",
+    "category": "4606"
+  },
+  {
+    "name": "International Conference on Very Large Databases",
+    "abbr": "VLDB",
+    "rank": "A*",
+    "category": "4605"
+  },
+  {
+    "name": "International Conference on Virtual Execution Environments",
+    "abbr": "VEE",
+    "rank": "B",
+    "category": "4606"
+  },
+  {
+    "name": "International Conference on Web and Social Media",
+    "abbr": "ICWSM",
+    "rank": "A",
+    "category": "4601"
+  },
+  {
+    "name": "International Conference on Web Engineering",
+    "abbr": "ICWE",
+    "rank": "B",
+    "category": "4605"
+  },
+  {
+    "name": "International Conference on Web Information Systems and Technologies",
+    "abbr": "WEBIST",
+    "rank": "C",
+    "category": "46"
+  },
+  {
+    "name": "International Conference on Web Information Systems Engineering",
+    "abbr": "WISE",
+    "rank": "B",
+    "category": "4605"
+  },
+  {
+    "name": "International Conference on Wireless Networks and Mobile Communications",
+    "abbr": "WINCOM",
+    "rank": "C",
+    "category": "4606"
+  },
+  {
+    "name": "International Congress on Computational and Applied Mathematics",
+    "abbr": "ICCAM",
+    "rank": "C",
+    "category": "4613"
+  },
+  {
+    "name": "International Cross-Domain Conference for Machine Learning and Knowledge Extraction",
+    "abbr": "CD-MAKE",
+    "rank": "C",
+    "category": "4602"
+  },
+  {
+    "name": "International Database Engineering and Applications Symposium",
+    "abbr": "IDEAS",
+    "rank": "C",
+    "category": "4605"
+  },
+  {
+    "name": "International European Conference on Parallel and Distributed Computing (was International Conference on Parallel Processing)",
+    "abbr": "EuroPar",
+    "rank": "B",
+    "category": "4606"
+  },
+  {
+    "name": "International FLINS Conference on Robotics and Artificial Intelligence (was International Fuzzy Logic and Intelligent technologies in Nuclear Science Conference)",
+    "abbr": "FLINS",
+    "rank": "C",
+    "category": "4602"
+  },
+  {
+    "name": "International Joint Conference on Artificial Intelligence",
+    "abbr": "IJCAI",
+    "rank": "A*",
+    "category": "4602"
+  },
+  {
+    "name": "International Joint Conference on Automated Reasoning",
+    "abbr": "IJCAR",
+    "rank": "A",
+    "category": "4602"
+  },
+  {
+    "name": "International Joint Conference on Autonomous Agents and Multiagent Systems (previously the International Conference on Multiagent Systems, ICMAS, changed in 2000)",
+    "abbr": "AAMAS",
+    "rank": "A",
+    "category": "4602"
+  },
+  {
+    "name": "International Joint Conference on Biometrics",
+    "abbr": "IJCB",
+    "rank": "B",
+    "category": "4603"
+  },
+  {
+    "name": "International Joint Conference on Computational Intelligence",
+    "abbr": "IJCCI",
+    "rank": "C",
+    "category": "4602"
+  },
+  {
+    "name": "International Joint Conference on Knowledge Discovery, Knowledge Engineering and Knowledge Management",
+    "abbr": "IC3K",
+    "rank": "C",
+    "category": "4605"
+  },
+  {
+    "name": "International Joint Conference on Natural Language Processing",
+    "abbr": "IJCNLP",
+    "rank": "B",
+    "category": "4602"
+  },
+  {
+    "name": "International Joint Conference on Rough Sets (2014 International Conference on Rough Sets and Current Trends in Computing joined with 3 others)",
+    "abbr": "IJCRS (was RSCTC)",
+    "rank": "C",
+    "category": "4602"
+  },
+  {
+    "name": "International Joint Conference on Rules and Reasoning",
+    "abbr": "RuleML+RR",
+    "rank": "B",
+    "category": "4602"
+  },
+  {
+    "name": "International KES Conference on Agents and Multiagent systems - Technologies and Applications",
+    "abbr": "KES AMSTA",
+    "rank": "C",
+    "category": "4602"
+  },
+  {
+    "name": "International Natural Language Generation Conference",
+    "abbr": "INLG",
+    "rank": "B",
+    "category": "4602"
+  },
+  {
+    "name": "International Network Optimization Conference",
+    "abbr": "INOC",
+    "rank": "C",
+    "category": "4606"
+  },
+  {
+    "name": "International Picture Coding Symposium",
+    "abbr": "PCS",
+    "rank": "C",
+    "category": "4603"
+  },
+  {
+    "name": "International Semantic Web Conference",
+    "abbr": "ISWC",
+    "rank": "A",
+    "category": "4605"
+  },
+  {
+    "name": "International Symposium on Algorithmic Game Theory",
+    "abbr": "SAGT",
+    "rank": "B",
+    "category": "4613"
+  },
+  {
+    "name": "International Symposium on Algorithms and Computation",
+    "abbr": "ISAAC",
+    "rank": "B",
+    "category": "4613"
+  },
+  {
+    "name": "International Symposium on Algorithms and Experiments for  Wireless Networks",
+    "abbr": "Algosensors",
+    "rank": "C",
+    "category": "4606"
+  },
+  {
+    "name": "International Symposium on Artificial Life and Robotics",
+    "abbr": "AROB",
+    "rank": "C",
+    "category": "4602"
+  },
+  {
+    "name": "International Symposium on Automated Technology for Verification and Analysis",
+    "abbr": "ATVA",
+    "rank": "B",
+    "category": "4612"
+  },
+  {
+    "name": "International Symposium on Automation and Robotics in Construction",
+    "abbr": "ISARC",
+    "rank": "C",
+    "category": "4602"
+  },
+  {
+    "name": "International Symposium on Autonomous Decentralized Systems",
+    "abbr": "ISADS",
+    "rank": "C",
+    "category": "4606"
+  },
+  {
+    "name": "International Symposium on Code Generation and Optimization",
+    "abbr": "CGO",
+    "rank": "A",
+    "category": "4612"
+  },
+  {
+    "name": "International Symposium on Combinatorial Optimisation",
+    "abbr": "ISCO",
+    "rank": "C",
+    "category": "4613"
+  },
+  {
+    "name": "International Symposium on Computational Geometry",
+    "abbr": "SoCG",
+    "rank": "A*",
+    "category": "4613"
+  },
+  {
+    "name": "International Symposium on Computer Architecture and High Performance Computing",
+    "abbr": "SBAC-PAD",
+    "rank": "C",
+    "category": "4606"
+  },
+  {
+    "name": "International Symposium on Design and Diagnostics of Electronic Circuits and Systems",
+    "abbr": "DDECS",
+    "rank": "C",
+    "category": "CSE"
+  },
+  {
+    "name": "International Symposium on Distributed Computing (was WDAG)",
+    "abbr": "DISC",
+    "rank": "A",
+    "category": "4606"
+  },
+  {
+    "name": "International Symposium on Distributed Simulation and Real Time Applications",
+    "abbr": "DS-RT",
+    "rank": "C",
+    "category": "4606"
+  },
+  {
+    "name": "International Symposium on Empirical Software Engineering and Measurement",
+    "abbr": "ESEM",
+    "rank": "A",
+    "category": "4612"
+  },
+  {
+    "name": "International Symposium on Experimental Algorithms",
+    "abbr": "SEA",
+    "rank": "B",
+    "category": "4613"
+  },
+  {
+    "name": "International Symposium on Formal Methods (was Formal Methods Europe FME)",
+    "abbr": "FM",
+    "rank": "B",
+    "category": "4612"
+  },
+  {
+    "name": "International Symposium on Foundations of Intelligent Systems",
+    "abbr": "ISMIS",
+    "rank": "C",
+    "category": "4602"
+  },
+  {
+    "name": "International Symposium on Fundamentals of Computation Theory",
+    "abbr": "FCT",
+    "rank": "B",
+    "category": "4613"
+  },
+  {
+    "name": "International Symposium on Grids and Clouds (was International Symposium on Grid Computing)",
+    "abbr": "ISGC",
+    "rank": "C",
+    "category": "4606"
+  },
+  {
+    "name": "International Symposium on High Performance Computer Architecture",
+    "abbr": "HPCA",
+    "rank": "A*",
+    "category": "CSE"
+  },
+  {
+    "name": "International Symposium on Information Assurance and Security",
+    "abbr": "IAS",
+    "rank": "C",
+    "category": "4604"
+  },
+  {
+    "name": "International Symposium on Information Theory and Its Applications",
+    "abbr": "ISITA",
+    "rank": "C",
+    "category": "4613"
+  },
+  {
+    "name": "International Symposium on Innovations in Intelligent Systems and Applications",
+    "abbr": "INISTA",
+    "rank": "C",
+    "category": "4602"
+  },
+  {
+    "name": "International Symposium on Latin American Theoretical Informatics",
+    "abbr": "LATIN",
+    "rank": "B",
+    "category": "4613"
+  },
+  {
+    "name": "International Symposium on Leveraging Applications of Formal Methods, Verification and Validation",
+    "abbr": "ISoLA",
+    "rank": "C",
+    "category": "4612"
+  },
+  {
+    "name": "International Symposium on Logic-based Program Synthesis and Transformation",
+    "abbr": "LOPSTR",
+    "rank": "C",
+    "category": "4613"
+  },
+  {
+    "name": "International Symposium on Mathematical Foundations of Computer Science",
+    "abbr": "MFCS",
+    "rank": "B",
+    "category": "4613"
+  },
+  {
+    "name": "International Symposium on Memory Management",
+    "abbr": "ISMM",
+    "rank": "C",
+    "category": "4606"
+  },
+  {
+    "name": "International Symposium on Microarchitecture",
+    "abbr": "MICRO",
+    "rank": "A*",
+    "category": "CSE"
+  },
+  {
+    "name": "International Symposium on Modelling and Optimization in Mobile, Ad Hoc, and Wireless Networks",
+    "abbr": "WiOpt",
+    "rank": "B",
+    "category": "4606"
+  },
+  {
+    "name": "International Symposium on Networks, Computers and Communications",
+    "abbr": "ISNCC",
+    "rank": "C",
+    "category": "4606"
+  },
+  {
+    "name": "International Symposium on Neural Networks",
+    "abbr": "ISNN",
+    "rank": "C",
+    "category": "4611"
+  },
+  {
+    "name": "International Symposium on New Ideas, New Paradigms, and Reflections on Programming and Software",
+    "abbr": "Onward",
+    "rank": "C",
+    "category": "4612"
+  },
+  {
+    "name": "International Symposium on Open Collaboration (was International Symposiums on Wikis)",
+    "abbr": "OPENSYM",
+    "rank": "C",
+    "category": "4612"
+  },
+  {
+    "name": "International Symposium on Parallel and Distributed Computing",
+    "abbr": "ISPDC",
+    "rank": "C",
+    "category": "4606"
+  },
+  {
+    "name": "International Symposium on Parameterized and Exact Computation (was IWPEC pre 2004)",
+    "abbr": "IPEC",
+    "rank": "B",
+    "category": "4613"
+  },
+  {
+    "name": "International Symposium on Robotics Research",
+    "abbr": "ISRR",
+    "rank": "C",
+    "category": "4602"
+  },
+  {
+    "name": "International Symposium on Search Based Software Engineering",
+    "abbr": "SSBSE",
+    "rank": "B",
+    "category": "4612"
+  },
+  {
+    "name": "International Symposium on Software Engineering for Adaptive and Self-Managing Systems",
+    "abbr": "SEAMS",
+    "rank": "A",
+    "category": "4612"
+  },
+  {
+    "name": "International Symposium on Software Reliability Engineering",
+    "abbr": "ISSRE",
+    "rank": "A",
+    "category": "4612"
+  },
+  {
+    "name": "International Symposium on Software Testing and Analysis",
+    "abbr": "ISSTA",
+    "rank": "A",
+    "category": "4612"
+  },
+  {
+    "name": "International Symposium on Spatial and Temporal Databases",
+    "abbr": "SSTD",
+    "rank": "B",
+    "category": "4601"
+  },
+  {
+    "name": "International Symposium on Spatial Data Handling",
+    "abbr": "SDH",
+    "rank": "C",
+    "category": "4601"
+  },
+  {
+    "name": "International Symposium on Spatial Data Quality",
+    "abbr": "ISSDQ",
+    "rank": "C",
+    "category": "4601"
+  },
+  {
+    "name": "International Symposium on String Processing and Information Retrieval",
+    "abbr": "SPIRE",
+    "rank": "C",
+    "category": "4605"
+  },
+  {
+    "name": "International Symposium on Symbolic and Algebraic Computation",
+    "abbr": "ISSAC",
+    "rank": "B",
+    "category": "4613"
+  },
+  {
+    "name": "International Symposium on Technology and Society",
+    "abbr": "ISTAS",
+    "rank": "C",
+    "category": "46"
+  },
+  {
+    "name": "International Symposium on Temporal Representation and Reasoning",
+    "abbr": "TIME",
+    "rank": "C",
+    "category": "4602"
+  },
+  {
+    "name": "International Symposium on the Mathematical Theory of Networks and Systems",
+    "abbr": "MTNS",
+    "rank": "C",
+    "category": "4606"
+  },
+  {
+    "name": "International Symposium on Theoretical Aspects of Computer Science",
+    "abbr": "STACS",
+    "rank": "A",
+    "category": "4613"
+  },
+  {
+    "name": "International Wordnet Conference (Global Wordnet Conference)",
+    "abbr": "GWC",
+    "rank": "C",
+    "category": "4605"
+  },
+  {
+    "name": "International Work-conference on the Interplay between Natural and Artificial Computation",
+    "abbr": "IWINAC",
+    "rank": "National",
+    "category": "4602"
+  },
+  {
+    "name": "International Workshop on Algebraic and Combinatorial Coding Theory",
+    "abbr": "ACCT",
+    "rank": "National",
+    "category": "4613"
+  },
+  {
+    "name": "International Workshop on Approximation Algorithms for Combinatorial Optimization Problems and International Conference on Randomization and Computation",
+    "abbr": "APPROX/RANDOM",
+    "rank": "A",
+    "category": "4613"
+  },
+  {
+    "name": "International Workshop on Combinations of Intelligent Methods and Applications",
+    "abbr": "CIMA",
+    "rank": "C",
+    "category": "4602"
+  },
+  {
+    "name": "International Workshop on Combinatorial Algorithm",
+    "abbr": "IWOCA",
+    "rank": "C",
+    "category": "4613"
+  },
+  {
+    "name": "International Workshop on Combinatorial Image Analysis: Theory and Applications",
+    "abbr": "IWCIA",
+    "rank": "C",
+    "category": "4603"
+  },
+  {
+    "name": "International Workshop on Coordination, Organizations, Institutions, Norms and Ethics for Governance of Multi-Agent Systems (Ethics added 2020)",
+    "abbr": "COINE",
+    "rank": "C",
+    "category": "4602"
+  },
+  {
+    "name": "International Workshop on Critical Information Infrastructures Security",
+    "abbr": "CRITIS",
+    "rank": "C",
+    "category": "4604"
+  },
+  {
+    "name": "International Workshop on Data Management on New Hardware",
+    "abbr": "DaMoN",
+    "rank": "C",
+    "category": "4605"
+  },
+  {
+    "name": "International Workshop on Data Warehousing and OLAP",
+    "abbr": "DOLAP",
+    "rank": "C",
+    "category": "4605"
+  },
+  {
+    "name": "International Workshop on Digital Watermarking",
+    "abbr": "IWDW",
+    "rank": "C",
+    "category": "4604"
+  },
+  {
+    "name": "International Workshop on Document Analysis Systems",
+    "abbr": "DAS",
+    "rank": "B",
+    "category": "4605"
+  },
+  {
+    "name": "International Workshop on Enterprise and Organizational Modelling and Simulation",
+    "abbr": "EOMAS",
+    "rank": "C",
+    "category": "4612"
+  },
+  {
+    "name": "International Workshop on Fast Software Encryption",
+    "abbr": "FSE",
+    "rank": "B",
+    "category": "4604"
+  },
+  {
+    "name": "International Workshop on Formal Methods for interactive Systems",
+    "abbr": "FMIS",
+    "rank": "C",
+    "category": "4612"
+  },
+  {
+    "name": "International Workshop on Graph-Theoretic Concepts in Computer Science",
+    "abbr": "WG",
+    "rank": "B",
+    "category": "4613"
+  },
+  {
+    "name": "International workshop on High-Level Parallel Programming and Applications",
+    "abbr": "HLPP",
+    "rank": "C",
+    "category": "4606"
+  },
+  {
+    "name": "International Workshop on High-Level Parallel Programming Models and Supportive Environments",
+    "abbr": "HIPS",
+    "rank": "C",
+    "category": "4606"
+  },
+  {
+    "name": "International Workshop on Modelling in Software Engineering",
+    "abbr": "MISE",
+    "rank": "C",
+    "category": "4612"
+  },
+  {
+    "name": "International Workshop on MultiAgent Based Simulation",
+    "abbr": "MABS",
+    "rank": "C",
+    "category": "4602"
+  },
+  {
+    "name": "International Workshop on Multimedia Signal Processing",
+    "abbr": "MMSP",
+    "rank": "C",
+    "category": "4603"
+  },
+  {
+    "name": "International Workshop on Post-Quantum Cryptography",
+    "abbr": "PQCrypto",
+    "rank": "C",
+    "category": "4604"
+  },
+  {
+    "name": "International Workshop on Principles of Diagnosis",
+    "abbr": "DX",
+    "rank": "C",
+    "category": "4612"
+  },
+  {
+    "name": "International Workshop on Requirements Engineering: Foundation for Software Quality",
+    "abbr": "REFSQ",
+    "rank": "B",
+    "category": "4612"
+  },
+  {
+    "name": "International Workshop on Software and Compilers for Embedded Systems",
+    "abbr": "SCOPES",
+    "rank": "C",
+    "category": "4606"
+  },
+  {
+    "name": "International Workshop on the Algorithmic Foundations of Robotics",
+    "abbr": "WAFR",
+    "rank": "C",
+    "category": "4602"
+  },
+  {
+    "name": "International Workshop on Visualization for Cyber Security",
+    "abbr": "VizSec",
+    "rank": "C",
+    "category": "4608"
+  },
+  {
+    "name": "International Workshop on Web and Wireless Geographical Information Systems",
+    "abbr": "W2GIS",
+    "rank": "C",
+    "category": "4601"
+  },
+  {
+    "name": "International Workshops on Enabling Technologies: Infrastructures for Collaborative Enterprises",
+    "abbr": "WETICE",
+    "rank": "C",
+    "category": "4606"
+  },
+  {
+    "name": "International World Wide Web Conference",
+    "abbr": "WWW",
+    "rank": "A*",
+    "category": "4606"
+  },
+  {
+    "name": "Internet Measurement Conference",
+    "abbr": "IMC",
+    "rank": "A",
+    "category": "4606"
+  },
+  {
+    "name": "Interspeech (combined EuroSpeech and ICSLP in 2000)",
+    "abbr": "Interspeech",
+    "rank": "A",
+    "category": "4602"
+  },
+  {
+    "name": "ISCA International Conference on Computer Applications in Industry and Engineering",
+    "abbr": "CAINE",
+    "rank": "C",
+    "category": "4601"
+  },
+  {
+    "name": "Joint Conference of the International Workshop on Software Measurement and the International Conference on Software Process and Product Measurement (IWSM and Mensura combined from 2007)",
+    "abbr": "IWSM Mensura",
+    "rank": "C",
+    "category": "4612"
+  },
+  {
+    "name": "KES International Symposium on Intelligent Decision Technologies",
+    "abbr": "KES IDT",
+    "rank": "C",
+    "category": "4602"
+  },
+  {
+    "name": "Knowledge capture",
+    "abbr": "K-CAP",
+    "rank": "B",
+    "category": "4605"
+  },
+  {
+    "name": "Knowledge Visualization and Visual Thinking",
+    "abbr": "KV",
+    "rank": "C",
+    "category": "4608"
+  },
+  {
+    "name": "Language Resources and Evaluation Conference",
+    "abbr": "LREC",
+    "rank": "B",
+    "category": "4602"
+  },
+  {
+    "name": "Language, Data and Knowledge",
+    "abbr": "LDK",
+    "rank": "C",
+    "category": "4602"
+  },
+  {
+    "name": "Latin American Conference on Informatics",
+    "abbr": "CLEI",
+    "rank": "C",
+    "category": "4602"
+  },
+  {
+    "name": "Latin-American Algorithms, Graphs and Optimization Symposium",
+    "abbr": "LAGOS",
+    "rank": "C",
+    "category": "4613"
+  },
+  {
+    "name": "Logic Programming and Automated Reasoning",
+    "abbr": "LPAR",
+    "rank": "B",
+    "category": "4613"
+  },
+  {
+    "name": "Logics in Artificial Intelligence, European Conference",
+    "abbr": "JELIA",
+    "rank": "B",
+    "category": "4613"
+  },
+  {
+    "name": "Machine Translation Summit",
+    "abbr": "MT SUMMIT",
+    "rank": "C",
+    "category": "4602"
+  },
+  {
+    "name": "Machines, Computations and Universality (was Universal Machines and Computations)",
+    "abbr": "MCU",
+    "rank": "C",
+    "category": "4613"
+  },
+  {
+    "name": "Mathematics of Program Construction",
+    "abbr": "MPC",
+    "rank": "B",
+    "category": "4613"
+  },
+  {
+    "name": "Measurement and Modeling of Computer Systems",
+    "abbr": "SIGMETRICS",
+    "rank": "A*",
+    "category": "4612"
+  },
+  {
+    "name": "Medical Image Computing and Computer-Assisted Intervention",
+    "abbr": "MICCAI",
+    "rank": "A",
+    "category": "4601"
+  },
+  {
+    "name": "Mobile and Ubiquitous Multimedia (ACM)",
+    "abbr": "MUM",
+    "rank": "B",
+    "category": "4608"
+  },
+  {
+    "name": "National Conference of the American Association for Artificial Intelligence",
+    "abbr": "AAAI",
+    "rank": "A*",
+    "category": "4602"
+  },
+  {
+    "name": "Network and Operating System Support for Digital Audio and Video",
+    "abbr": "NOSSDAV",
+    "rank": "B",
+    "category": "4606"
+  },
+  {
+    "name": "New Security Paradigms Workshop",
+    "abbr": "NSPW",
+    "rank": "C",
+    "category": "4604"
+  },
+  {
+    "name": "North American Association for Computational Linguistics",
+    "abbr": "NAACL",
+    "rank": "A",
+    "category": "4602"
+  },
+  {
+    "name": "On-Line Testing and Robust System Design",
+    "abbr": "IOLTS",
+    "rank": "C",
+    "category": "CSE"
+  },
+  {
+    "name": "Pacific Asia Conference on Language, Information and Computation",
+    "abbr": "PACLIC",
+    "rank": "C",
+    "category": "4602"
+  },
+  {
+    "name": "Pacific Rim International Conference on Artificial Intelligence",
+    "abbr": "PRICAI",
+    "rank": "B",
+    "category": "4602"
+  },
+  {
+    "name": "Pacific Rim International Symposium on Dependable Computing",
+    "abbr": "PRDC",
+    "rank": "C",
+    "category": "4612"
+  },
+  {
+    "name": "Pacific Rim Knowledge Acquisition Workshop",
+    "abbr": "PKAW",
+    "rank": "C",
+    "category": "4602"
+  },
+  {
+    "name": "Pacific-Asia Conference on Knowledge Discovery and Data Mining",
+    "abbr": "PAKDD",
+    "rank": "B",
+    "category": "4605"
+  },
+  {
+    "name": "Pacific-Rim Symposium on Image and Video Technology",
+    "abbr": "PSIVT",
+    "rank": "C",
+    "category": "4603"
+  },
+  {
+    "name": "Parallel Problem Solving from Nature",
+    "abbr": "PPSN",
+    "rank": "A",
+    "category": "4611"
+  },
+  {
+    "name": "Passive and Active Measurement Conference",
+    "abbr": "PAM",
+    "rank": "B",
+    "category": "4606"
+  },
+  {
+    "name": "Pattern Languages of Programs",
+    "abbr": "PLOP",
+    "rank": "C",
+    "category": "4612"
+  },
+  {
+    "name": "Practical Aspects of Declarative Languages",
+    "abbr": "PADL",
+    "rank": "C",
+    "category": "4612"
+  },
+  {
+    "name": "Practice and Theory of Automated Timetabling",
+    "abbr": "PATAT",
+    "rank": "C",
+    "category": "4601"
+  },
+  {
+    "name": "Principles and Practice of Parallel Programming",
+    "abbr": "PPoPP",
+    "rank": "B",
+    "category": "4606"
+  },
+  {
+    "name": "Privacy Enhancing Technologies Symposium (was International Workshop of Privacy Enhancing Technologies)",
+    "abbr": "PETS",
+    "rank": "A",
+    "category": "4604"
+  },
+  {
+    "name": "Privacy in Statistical Databases",
+    "abbr": "PSD",
+    "rank": "C",
+    "category": "4604"
+  },
+  {
+    "name": "Product Focused Software Process Improvement",
+    "abbr": "PROFES",
+    "rank": "B",
+    "category": "4612"
+  },
+  {
+    "name": "Real Time Systems Symposium",
+    "abbr": "RTSS",
+    "rank": "A",
+    "category": "4606"
+  },
+  {
+    "name": "Robot Soccer World Cup",
+    "abbr": "RoboCup",
+    "rank": "C",
+    "category": "4602"
+  },
+  {
+    "name": "Selected Areas in Cryptography",
+    "abbr": "SAC",
+    "rank": "B",
+    "category": "4604"
+  },
+  {
+    "name": "SIAM Conference on Discrete Mathematics",
+    "abbr": "DM",
+    "rank": "C",
+    "category": "4613"
+  },
+  {
+    "name": "SIAM Conference on Optimization",
+    "abbr": "OP",
+    "rank": "C",
+    "category": "4602"
+  },
+  {
+    "name": "SIAM International Conference on Data Mining",
+    "abbr": "SDM",
+    "rank": "A",
+    "category": "4605"
+  },
+  {
+    "name": "SIGGRAPH Asia",
+    "abbr": "SiggraphA",
+    "rank": "A*",
+    "category": "4607"
+  },
+  {
+    "name": "Simulation and Synthesis in Medical Imaging",
+    "abbr": "SASHIMI",
+    "rank": "C",
+    "category": "4602"
+  },
+  {
+    "name": "Smart Card Research and Advanced Application Conference",
+    "abbr": "CARDIS",
+    "rank": "C",
+    "category": "4604"
+  },
+  {
+    "name": "Software Process Improvement and Capability Determination",
+    "abbr": "SPICE",
+    "rank": "C",
+    "category": "4612"
+  },
+  {
+    "name": "Software Product Lines Conference",
+    "abbr": "SPLC",
+    "rank": "B",
+    "category": "4612"
+  },
+  {
+    "name": "Software Quality, Reliability, and Security (was International Conference on Quality Software, QSIC, that merged with SERE 2015)",
+    "abbr": "QRS",
+    "rank": "C",
+    "category": "4612"
+  },
+  {
+    "name": "Static Analysis Symposium",
+    "abbr": "SAS",
+    "rank": "B",
+    "category": "4612"
+  },
+  {
+    "name": "Structural and Syntactical Pattern Recognition",
+    "abbr": "SSPR",
+    "rank": "B",
+    "category": "4603"
+  },
+  {
+    "name": "Symposium Model Analysis and Simulation of Computer and Telecommunications Systems",
+    "abbr": "MASCOTS",
+    "rank": "B",
+    "category": "4606"
+  },
+  {
+    "name": "Symposium of Asian Association for Algorithms and Computation",
+    "abbr": "AAAC",
+    "rank": "C",
+    "category": "4613"
+  },
+  {
+    "name": "Symposium on Advances in DB and Information Systems",
+    "abbr": "ADBIS",
+    "rank": "C",
+    "category": "4605"
+  },
+  {
+    "name": "Symposium on Geometry Processing",
+    "abbr": "SGP",
+    "rank": "B",
+    "category": "4607"
+  },
+  {
+    "name": "Symposium on High Performance Chips",
+    "abbr": "HOTCHIPS (HCS)",
+    "rank": "C",
+    "category": "4606"
+  },
+  {
+    "name": "Symposium on Parallelism in Algorithms and Architectures",
+    "abbr": "SPAA",
+    "rank": "B",
+    "category": "4606"
+  },
+  {
+    "name": "Symposium on Reliable Distributed Systems",
+    "abbr": "SRDS",
+    "rank": "B",
+    "category": "4606"
+  },
+  {
+    "name": "Symposium on Stabilization, Safety, and Security of Distributed Systems",
+    "abbr": "SSS",
+    "rank": "C",
+    "category": "4604"
+  },
+  {
+    "name": "Symposium On Usable Privacy and Security",
+    "abbr": "SOUPS",
+    "rank": "A",
+    "category": "4608"
+  },
+  {
+    "name": "Tangible, Embedded, and Embodied Interaction",
+    "abbr": "TEI",
+    "rank": "B",
+    "category": "4608"
+  },
+  {
+    "name": "The ACM SIGCAS/SIGCHI Conference on Computing and Sustainable Societies",
+    "abbr": "COMPASS",
+    "rank": "C",
+    "category": "4608"
+  },
+  {
+    "name": "The International Conference on Intelligent Environments",
+    "abbr": "IE",
+    "rank": "B",
+    "category": "4602"
+  },
+  {
+    "name": "The International Conference on Verification and Evaluation of Computer and Communication Systems",
+    "abbr": "VECoS",
+    "rank": "C",
+    "category": "4606"
+  },
+  {
+    "name": "The International Symposium on Research in Attacks, Intrusions and Defenses (was International Symposium on Recent Advances in Intrusion Detection)",
+    "abbr": "RAID",
+    "rank": "A",
+    "category": "4604"
+  },
+  {
+    "name": "The Symposium of Combinatorial Search",
+    "abbr": "SoCS",
+    "rank": "B",
+    "category": "4602"
+  },
+  {
+    "name": "The Theory and Application of Diagrams",
+    "abbr": "DIAGRAMS",
+    "rank": "C",
+    "category": "4602"
+  },
+  {
+    "name": "Theoretical Aspects of Rationality and Knowledge",
+    "abbr": "TARK",
+    "rank": "B",
+    "category": "4613"
+  },
+  {
+    "name": "Theory of Cryptography Conference",
+    "abbr": "TCC",
+    "rank": "B",
+    "category": "4604"
+  },
+  {
+    "name": "Tools and Algorithms for Construction and Analysis of Systems",
+    "abbr": "TACAS",
+    "rank": "A",
+    "category": "4612"
+  },
+  {
+    "name": "Usenix Annual Technical Conference",
+    "abbr": "USENIX",
+    "rank": "A",
+    "category": "4606"
+  },
+  {
+    "name": "Usenix Network and Distributed System Security Symposium",
+    "abbr": "NDSS",
+    "rank": "A*",
+    "category": "4604"
+  },
+  {
+    "name": "Usenix Security Symposium",
+    "abbr": "USENIX-Security",
+    "rank": "A*",
+    "category": "4604"
+  },
+  {
+    "name": "Usenix Symposium on Operating Systems Design and Implementation",
+    "abbr": "OSDI",
+    "rank": "A*",
+    "category": "4606"
+  },
+  {
+    "name": "USENIX Workshop on Hot Topics in Operating Systems",
+    "abbr": "HotOS",
+    "rank": "A",
+    "category": "4606"
+  },
+  {
+    "name": "Verification, Model Checking and Abstract Interpretation",
+    "abbr": "VMCAI",
+    "rank": "B",
+    "category": "4612"
+  },
+  {
+    "name": "Visual Analytics",
+    "abbr": "EuroVA",
+    "rank": "C",
+    "category": "4608"
+  },
+  {
+    "name": "Visual Information Communication and Interaction",
+    "abbr": "VINCI",
+    "rank": "C",
+    "category": "4608"
+  },
+  {
+    "name": "Web and Big Data",
+    "abbr": "APWEB",
+    "rank": "C",
+    "category": "4605"
+  },
+  {
+    "name": "Workshop in Information Security Theory and Practices",
+    "abbr": "WISTP",
+    "rank": "C",
+    "category": "4604"
+  },
+  {
+    "name": "Workshop on Algorithm Engineering and Experiments",
+    "abbr": "ALENEX",
+    "rank": "A",
+    "category": "4613"
+  },
+  {
+    "name": "Workshop on Algorithmic Approaches for Transportation Modelling, Optimization, and Systems",
+    "abbr": "ATMOS",
+    "rank": "C",
+    "category": "4613"
+  },
+  {
+    "name": "Workshop on Algorithms And Models For The Web Graph",
+    "abbr": "WAW",
+    "rank": "C",
+    "category": "4613"
+  },
+  {
+    "name": "Workshop on Algorithms in Bioinformatics",
+    "abbr": "WABI",
+    "rank": "C",
+    "category": "4601"
+  },
+  {
+    "name": "Workshop on Applications of Graph Theory in Wireless Ad hoc Networks and Sensor Networks",
+    "abbr": "Graph-hoc",
+    "rank": "C",
+    "category": "4606"
+  },
+  {
+    "name": "Workshop on Approximation and Online Algorithms",
+    "abbr": "WAOA",
+    "rank": "B",
+    "category": "4613"
+  },
+  {
+    "name": "Workshop on Computational Optimization",
+    "abbr": "WCO",
+    "rank": "C",
+    "category": "4613"
+  },
+  {
+    "name": "Workshop on Constraint Satisfaction for Planning and Scheduling",
+    "abbr": "COPLAS",
+    "rank": "C",
+    "category": "4602"
+  },
+  {
+    "name": "Workshop on Cryptographic Hardware and Embedded Systems",
+    "abbr": "CHES",
+    "rank": "A",
+    "category": "4604"
+  },
+  {
+    "name": "Workshop on Domain Specific Modelling",
+    "abbr": "DSM",
+    "rank": "C",
+    "category": "4612"
+  },
+  {
+    "name": "Workshop on Fault Diagnosis and Tolerance in Cryptography",
+    "abbr": "FDTC",
+    "rank": "C",
+    "category": "4604"
+  },
+  {
+    "name": "Workshop on Formal Techniques for Java-like Programs",
+    "abbr": "FTfJP",
+    "rank": "C",
+    "category": "4612"
+  },
+  {
+    "name": "Workshop on Job Scheduling Strategies for Parallel Processing",
+    "abbr": "JSSPP",
+    "rank": "C",
+    "category": "4606"
+  },
+  {
+    "name": "Workshop on Logic, Language, Information and Computation",
+    "abbr": "WoLLIC",
+    "rank": "C",
+    "category": "4613"
+  },
+  {
+    "name": "Workshop on Programming Languages and Operating Systems",
+    "abbr": "PLOS",
+    "rank": "C",
+    "category": "4606"
+  },
+  {
+    "name": "Workshop on the Arithmetic of Finite Fields",
+    "abbr": "WAIFI",
+    "rank": "C",
+    "category": "4613"
+  },
+  {
+    "name": "World Conference on Educational Multimedia, Hypermedia and Telecommunications",
+    "abbr": "ED-MEDIA",
+    "rank": "C",
+    "category": "4601"
+  },
+  {
+    "name": "World Conference on Information Systems and Technologies",
+    "abbr": "WorldCIST",
+    "rank": "C",
+    "category": "46"
+  }
+]
